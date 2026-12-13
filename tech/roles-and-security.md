@@ -63,7 +63,7 @@ Sign in as each role and try each action, on the till, in the waiter app, in POS
 | RS-38 | As the owner, long after signing in: change bank details, export customers, erase a customer, edit a role, change Razorpay keys | Each asks you to confirm it's you again first. |
 | RS-39 | Account → Devices | Every signed-in device is listed. Signing one out ends it at once. "Sign out everywhere" works. |
 | RS-40 | Sign out, then Back and refresh; open a saved link | No data is shown. Old links need sign-in. |
-| RS-41 | Leave the dashboard's POS page idle for 6 minutes | It signs out, like the till locking. |
+| RS-41 | Leave the dashboard's POS page idle for 20 minutes, with a dashboard tab open beside it | Both are still signed in. Only the till locks itself. |
 | RS-42 | A till PIN typed into the dashboard's sign-in | It does not work. A PIN only ever unlocks a till. |
 | RS-43 | Two staff with the same till PIN | The second is refused when it is set. |
 | RS-44 | Remove a staff member while they are signed in to the dashboard, POS, the waiter app and the till | Dashboard and POS: refused at the next action. Waiter app and till: refused within a few minutes, and at once when a manager revokes them on the till itself. |
