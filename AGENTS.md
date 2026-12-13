@@ -36,7 +36,7 @@ In a script, a check marked **(till runs tables)** or **(Cloud runs tables)** ap
 2. **Understand it.** Look at the screenshot and read their note. Work out the app, the screen, what they did, what they expected and what happened. Copy any error text and reference code from the screenshot word for word.
 3. **Check it against the three files.**
    - **Money:** if the report is about an amount, find the order on the answer sheet. The answer sheet is the same at both outlets. If the app's figure matches the answer sheet, tell the tester kindly that the app is right and why (e.g. "Table bills carry a 10% service charge, so order A is ₹785"), and record the step as Pass. If it differs, it is a bug: put both figures in the report.
-   - **Removed, not in this release, or meant to be this way:** if it matches a row in those sections of `KNOWN-LIMITS.md` (for example, there is no cash drawer any more), tell the tester, record the step as **Known**, and do not file a bug unless they say the limit itself is not behaving as described.
+   - **Removed, not in this release, or meant to be this way:** if it matches a row in those sections of `KNOWN-LIMITS.md` (for example, carrying a table forward), tell the tester, record the step as **Known**, and do not file a bug unless they say the limit itself is not behaving as described.
    - **Known gap (KG-…) or open question (OQ-…):** search `bugs/*/BUG-*.md` for that id. If one already exists, record the step as **Known** with that bug's id. If none exists, file it and put the id in the title.
 4. **Ask at most 2 short questions**, only for things you cannot tell. Usually: the step number, the outlet, the bill number or table, and whether the internet was on. If they don't know, write "Not sure". Do not interrogate.
 5. **Check for duplicates.** Search titles, steps and screens in every `bugs/*/BUG-*.md`. If one looks the same, tell the tester ("This looks like BUG-anu-003: …"). Still save their report, and fill "Possible duplicate of". The tech lead merges duplicates.
@@ -69,7 +69,7 @@ If a step has no result by the time they say they are finished, ask about it onc
 
 ## Cash sheet
 
-There is **no cash drawer** in SoBoss any more. Cash is an ordinary payment, a pay out is a cash expense, and the dashboard's Day end shows a **Cash summary**: cash taken, cash refunded, cash expenses and expected cash, by staff member and by where it was taken. The cash sheet lets the testers check that summary.
+Cash is an ordinary payment, a pay out is a cash expense, and the dashboard's Day end shows a **Cash summary**: cash taken, cash refunded, cash expenses and expected cash, by staff member and by where it was taken. The cash sheet lets the testers check that summary.
 
 Whenever the tester says they took cash, paid cash out or refunded cash, add a row to `bugs/<name>/cash-sheet.md` and commit it with their next progress or bug commit.
 

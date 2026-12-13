@@ -23,7 +23,7 @@ Use the standard orders from [the answer sheet](../TEST-RESTAURANT.md) so the pa
 | PR-13 | Bill paid by two methods; a card payment | Both payments are listed with their amounts. The card shows its slip number. |
 | PR-14 | Credit note | It prints with its own number, the dishes returned, the tax reversed, the refund method, and the original bill's number. |
 | PR-15 | Look for X report and Z report printing on the till | Not there (removed 4–5 Dec). The Z is taken in Dashboard → Day end. |
-| PR-16 | Cash box kick, if the printer drives one | It opens on a cash payment, and not on a card-only or UPI-only payment. With "Open the drawer on cash payments" off, it stays shut. (There is no cash drawer in the software; this is only the printer's kick.) |
+| PR-16 | (removed) | The printer no longer opens the cash box (owner, 13 Dec) |
 
 ## Sent from the cloud
 

@@ -10,8 +10,7 @@ These existed when the kit was first written and were taken out on purpose.
 
 | What | Removed | What you will see instead |
 |---|---|---|
-| The cash drawer: opening float, open and close a drawer, pay in, safe drop, drawer count, "expected in drawer", a manager approving a drawer difference | 2 Dec 2026 | No drawer anywhere. Cash is an ordinary payment. Cash paid out for a cost is an **expense** (Pay out on the till, or Expenses in the dashboard). One optional cash count at day end |
-| The dashboard's **Shifts** tab, and drawer permissions in the role editor | 2 Dec 2026 | Not shown |
+| Opening and closing a cash shift, pay in, safe drop; the dashboard's **Shifts** tab; the printer opening the cash box | 2 and 13 Dec 2026 | None of it exists. Cash is an ordinary payment. Cash paid out for a cost is an **expense** (Pay out on the till, or Expenses in the dashboard). One optional cash count at day end. Open the cash box with its key |
 | The waiter app's **Cash shift** | 2 Dec 2026 | Not shown |
 | Printing the X and Z reports on the till; the till's day-end screen | 4–5 Dec 2026 | The day is closed in the dashboard: Orders & Billing → **Day end** → **Take Z report** |
 | Carrying a table forward to the next day | 4–5 Dec 2026 | An open table with food on it stops the day from closing until it is paid or voided |
@@ -40,7 +39,7 @@ These existed when the kit was first written and were taken out on purpose.
 
 | What you see | Why it is right |
 |---|---|
-| No cash drawer, no float, no "expected in drawer" | The drawer is switched off for the whole platform. The day end shows a cash summary instead |
+| The till does not know about the change float in the box | The day end shows a cash summary: cash taken, refunded, paid out and expected |
 | Card on the bank's machine, or UPI marked paid by hand, is refused for a cashier or waiter | Only the provider can confirm a payment. A typed slip needs a manager's right and a slip number (owner decision 14). Use the UPI QR, or call the manager. **But see KG-5:** the till itself does not check this yet. On a `main` build there is no decision 14 at all (`SETUP.md` section 1) |
 | Card and hand-marked UPI show as "unconfirmed" in the day end | Nobody but the bank or the guest's UPI app saw that money arrive. Not on a `main` build |
 | Cloud Outlet refuses an order and names a station ("no kitchen screen or printer…") | The cloud only takes an order a kitchen can receive. Open that station's Kitchen screen and wait a moment |

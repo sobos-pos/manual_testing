@@ -33,7 +33,7 @@ Step prefixes: **O** owner · **C** cashier at the till · **W** waiter · **K**
 | Correcting bills: void, walk-out, credit note, refund | C-64, C-66, M-07, M-08, M-11 to M-17, P-29, P-30, P-39, P-40, D-29, D-30, CD-25 | MT-35 to MT-43, PM-11 to PM-15, PR-14 |
 | Bill numbers and series | C-65, O-72, O-73, M-36, CD-37 | MT-44 to MT-50, SY-02, SY-24, OF-16, EC-18 |
 | Cash: pay outs as expenses, who took the cash, cash summary | C-67 to C-70, M-22, M-35, M-43, P-45, P-48, D-31, D-50, D-51, CD-26, CD-36, CD-38 | MT-51 to MT-53, SY-06, SY-14, CO-27, OF-15 |
-| The drawer, X report and carry forward are gone | C-02, C-10, C-69, M-33, P-01, W-07, O-04, O-58, D-02, D-49 | TL-12, PR-15, RS-20, TM-04 |
+| X report and carry forward are gone | C-69, M-33, D-49 | TL-12, PR-15, TM-04 |
 | Closing the day in Day end (Take Z report) | M-32 to M-39, P-46, P-47, D-48 to D-52, CD-35 to CD-38 | MT-54 to MT-56, TM-01 to TM-04, CO-32, CO-33 |
 | Manager approvals: PIN pop-up at the till, sign-in on the cloud | M-01 to M-09, C-39, P-27, P-28, W-33 | RS-03, RS-08, MT-18, XO-19 |
 | POS in a browser at Main Outlet | M-26 to M-31 | RS-41, PR-17, PR-19, OF-17 |
@@ -68,7 +68,7 @@ Each product change, and where kit version 2 tests it. Dates and commits are in 
 | Change | Steps |
 |---|---|
 | Two outlet profiles: Main Outlet with a till, Cloud Outlet without | O-02, O-52, P-01 to P-48, W-60 to W-72, K-28 to K-42, G-43 to G-49, CD-01 to CD-41, CO-01 to CO-34, PC-10 |
-| Cash drawer switched off: no float, open, close, pay in, safe drop, Shifts tab, Cash shift | C-02, C-69, W-07, O-04, O-35, M-35, TL-12, RS-20 |
+| Cash with nothing to open or close: billing opens at once, one Cash summary | C-03, D-02, CD-03, M-35 | — |
 | Pay outs become cash expenses | C-67, C-68, M-22, M-43, P-45, D-31, CD-26, SY-14, CO-27 |
 | Who took each payment, from where, cash given and change | M-35, M-41, O-56, D-43, D-50, CD-36, SY-06, MT-52 |
 | Day end Cash summary and optional counted cash | M-35, M-37, P-46, D-50, D-51, CD-38, MT-51, MT-53, EC-20 |

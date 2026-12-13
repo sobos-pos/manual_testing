@@ -78,6 +78,12 @@ An outlet with no active paired till is a **cloud outlet** (the kit's Cloud Outl
 
 This is switched on only by a shell step on a fresh outlet that has never traded (`SETUP.md` section 1). It is not certified for production, and the revocation of a guest's pairing during an outage is the known risk to check first (XO-14).
 
+## 5. Not yet on `main`: the code behind cash shifts is deleted, 13 December
+
+| Date | Change | Commits | What it changed in the kit |
+|---|---|---|---|
+| 13 Dec | Cash shifts are deleted from the Cloud, the till, the browser POS and the waiter app, with their settings, permissions and the server switch. The printer no longer opens the cash box | not committed yet | PR-16 and RS-20 removed; GO-LIVE asks for the cash box key; steps that checked the old screens were gone are reworded, with the same numbers |
+
 ## What changed in the kit itself
 
 - **Every step was renumbered.** No result had been recorded against version 1 (`bugs/` held only the example), so nothing pointed at the old IDs. From now on step IDs are never renumbered or reused.

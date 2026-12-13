@@ -10,7 +10,7 @@ What the kit tests depends on the build. As of 8 December 2026:
 
 | Build | What it has | What it lacks |
 |---|---|---|
-| `main` (backend `7c6a6a1`, frontend `6a6b14b`, 5 Dec) | Cash drawer off; X/Z printing and carry forward removed; Day end with Cash summary; payment attribution; pay outs as expenses; credit note pop-up and per-dish cap; one bill search box; one PIN pad; guest redesign; website embed | **No Cloud Outlet support**: no Kitchen screen, no cloud printer, no tables in POS at an outlet with no till, no waiter app cloud mode. No decision 14 (hand-marked payments), no "unconfirmed", no `C`/`L` invoice series, no "Till lost" |
+| `main` (backend `7c6a6a1`, frontend `6a6b14b`, 5 Dec) | Cash as an ordinary payment; X/Z printing and carry forward removed; Day end with Cash summary; payment attribution; pay outs as expenses; credit note pop-up and per-dish cap; one bill search box; one PIN pad; guest redesign; website embed | **No Cloud Outlet support**: no Kitchen screen, no cloud printer, no tables in POS at an outlet with no till, no waiter app cloud mode. No decision 14 (hand-marked payments), no "unconfirmed", no `C`/`L` invoice series, no "Till lost" |
 | `claude/later-wave` (backend `836db4d`, frontend `24d69f2`, 6 Dec) | `main` plus all of the above for Cloud Outlet, and POS Billing on one screen at every width | Cloud runs tables |
 | `codex/cloud-first-execution` (backend `d77e402`, frontend `f0f6d58`, 7 Dec; not merged to `main`) | `claude/later-wave` plus Cloud runs tables at a till outlet | Nothing is switched on by default. The switch is a shell step on the server |
 
@@ -80,7 +80,7 @@ python manage.py seed_dashboard_more
 
 ## 4. Server and settings the scripts rely on
 
-**Server:** leave `SOBOSS_CASH_DRAWER_ENABLED` unset (the drawer stays off). Razorpay must be bound in **test mode**: Cloud Outlet has no other way to take UPI.
+**Server:** Razorpay must be bound in **test mode**: Cloud Outlet has no other way to take UPI.
 
 Set these in Dashboard → Settings (search for the name), **at both outlets**. Everything not listed stays at its default.
 
@@ -108,8 +108,6 @@ Set these in Dashboard → Settings (search for the name), **at both outlets**. 
 | Use up stock when an order is confirmed | On | On | Stock falls after a sale |
 | Print a payment QR on the bill | Off | Off | `tech/printer.md` turns it on for its own checks |
 | Offers, Loyalty points | Off | Off | Not in this release (`KNOWN-LIMITS.md`) |
-
-There are no drawer settings any more (opening float, drawer difference, open a drawer before billing). If any shows, report it.
 
 **If the pilot outlets charge no service charge,** keep these settings anyway. The takeaway orders prove the no-charge arithmetic, and the table orders prove the charge is right when an outlet turns it on.
 

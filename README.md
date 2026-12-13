@@ -4,7 +4,7 @@ You test the SoBoss restaurant system by hand, the way a real owner, manager, ca
 
 This is the last round of testing before real restaurants use the system. Be strict: if money is off by one rupee, report it.
 
-**This is kit version 2 (8 December 2026).** It replaces the version of 14 November. The restaurant now has two outlets, one with a till and one without, and the cash drawer is gone. [What changed](WHAT-CHANGED.md) lists every change.
+**This is kit version 2 (8 December 2026).** It replaces the version of 14 November. The restaurant now has two outlets, one with a till and one without. [What changed](WHAT-CHANGED.md) lists every change.
 
 ## What you get from us
 

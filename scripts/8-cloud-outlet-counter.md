@@ -15,8 +15,8 @@ Do each step in order. **Check** says what should happen. If it doesn't, screens
 
 | Step | Do this | Check |
 |---|---|---|
-| P-01 | Sign in to the dashboard as the cashier (email and password, or phone and code). Choose **Cloud Outlet**. Open **POS**. | POS opens on the floor, grouped by Main Hall and Rooftop, with Takeaway beside it. There is no PIN pad, no drawer, and nothing about a till. |
-| P-02 | Look at the tabs. | Billing (tables and takeaway), Guest orders, Orders, and Pay out if your role may record one. No Drawer. No Staff. |
+| P-01 | Sign in to the dashboard as the cashier (email and password, or phone and code). Choose **Cloud Outlet**. Open **POS**. | POS opens on the floor, grouped by Main Hall and Rooftop, with Takeaway beside it. There is no PIN pad, and nothing about a till. |
+| P-02 | Look at the tabs. | Billing (tables and takeaway), Guest orders, Orders, and Pay out if your role may record one. No Staff. |
 | P-03 | Ask the kitchen whether a Kitchen screen is open for Main Kitchen, Tandoor and Beverage Bar. | All three are open (script 4, K-30). Without them, Cloud Outlet takes no orders (section 3). |
 | P-04 | Open POS on a phone's browser too, signed in as the cashier. | The same screen fits the phone: dishes in two columns, the bill as one dark "View bill" line at the bottom. Tapping it opens the bill. Close the phone's POS. |
 | P-05 | Leave POS untouched for 6 minutes. | You are signed out of POS, as a till would lock. Sign in again. |
@@ -107,7 +107,7 @@ Needs the customer (script 5, section 8) and the waiter (script 3, section 9).
 | Step | Do this | Check |
 |---|---|---|
 | P-45 | Record ₹150 paid out in cash for milk: POS → Pay out, or (as the manager) Orders & Billing → Expenses with "paid in cash". | It is saved as an expense paid in cash, with its head. Tell your AI the cash line. |
-| P-46 | As the manager, open Orders & Billing → **Day end** for Cloud Outlet. | It lists sales, payment methods and corrections for today. Card shows how much of it is **unconfirmed** (P-11, P-12). There is a **Cash summary**: cash taken, cash refunded, cash expenses, expected cash. There is no drawer block. |
+| P-46 | As the manager, open Orders & Billing → **Day end** for Cloud Outlet. | It lists sales, payment methods and corrections for today. Card shows how much of it is **unconfirmed** (P-11, P-12). There is a **Cash summary**: cash taken, cash refunded, cash expenses, expected cash. |
 | P-47 | Leave one table seated with food on it. Read "Close the day". | "The day cannot be closed yet", listing the open table. Settle it by the UPI QR. |
 | P-48 | Ask your AI what cash you took at Cloud Outlet today. Compare with the cash summary's "Cash taken". | They match. If you did every cash step once: **₹1,630** taken (T1 483, order A 785, order C share 362), ₹150 expenses, expected **₹1,480**. |
 

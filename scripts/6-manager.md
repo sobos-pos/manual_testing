@@ -9,7 +9,7 @@ Do each step in order. **Check** says what should happen. If it doesn't, screens
 
 Sections 1 to 4 are at **Main Outlet**. Ask the tech lead which way it runs this round: checks marked **(till runs tables)** or **(Cloud runs tables)** apply only in that mode. Section 5 covers both outlets.
 
-**There is no cash drawer.** You approve no drawer differences. At the end of the day you may enter one cash count.
+At the end of the day you may enter one cash count.
 
 **Cash sheet.** When a refund is paid in cash, tell your AI, e.g. *"Cash: refund 115.50, T1 lassi."*
 
@@ -35,7 +35,7 @@ The cashier stays signed in. You type your PIN only when the till asks for a man
 |---|---|---|
 | M-10 | The cashier needs a card payment (C-15). Unlock the till with your PIN, choose Card, and try without a slip number; then with a slip number and an approval code. Lock the till. | Without a slip number it is refused. With it the bill settles in your name. |
 | M-11 | Open Today's bills. Find the takeaway bill for **order T1** (₹483, paid in cash). Open **Credit note**. | A pop-up opens. You pick the dish and quantity. Confirm is refused while the reason is blank. |
-| M-12 | Credit the Sweet Lassi only, with a reason, refunded in cash. | The refund total is **₹115.50**. The credit note gets its own number (e.g. `KOR-CN2627-00001`). Nothing mentions a drawer. Tell your AI the cash line. |
+| M-12 | Credit the Sweet Lassi only, with a reason, refunded in cash. | The refund total is **₹115.50**. The credit note gets its own number (e.g. `KOR-CN2627-00001`). Tell your AI the cash line. |
 | M-13 | Open the original T1 bill again. | It is unchanged: same number, same ₹483. The credit note is shown against it. |
 | M-14 | Try a second credit note on T1 for the lassi again, or for 2 Chicken Biryani. | Refused. A dish can only go back as often as it was sold, and credit notes never add up to more than the bill. |
 | M-15 | Issue a credit note for the Filter Coffee on **T2** (paid by the UPI QR) and send the refund back to UPI. | The till says the refund was initiated (not "refunded"). No cash is involved. In the dashboard, the bill later shows the refund and its status. |
@@ -77,7 +77,7 @@ Do this last, when everyone has finished for the day. Do it at Main Outlet, then
 | M-32 | Leave one table seated with an unpaid order (**order J**). In the dashboard, open Orders & Billing → **Day end** for Main Outlet. | "Close the day" says the day cannot be closed yet, and lists why: the open table, and anything else open (an unpaid bill, a guest order waiting, sales the till has not sent yet). **(Cloud runs tables)** Also any rounds from an outage still to be sorted out. |
 | M-33 | Look for a way to carry the table forward to tomorrow. | There is none (removed on 5 Dec; OQ-6). Settle the table by the UPI QR. The list clears. |
 | M-34 | Read the Sales breakdown and Payment methods. Ask your AI for the testers' figures for today at Main Outlet. | Sales by cash, card and UPI match the testers' sheets. Card shows how much of it is **unconfirmed** (typed slips). Voids, walk-outs, discounts and credit notes each show as their own figure. |
-| M-35 | Read the **Cash summary**, "Cash taken by staff member" and "Cash taken by where it was taken". | Cash taken, cash refunded (the ₹115.50 credit note), cash expenses (the ₹150 pay out) and expected cash. Each person's cash is under their name. Cash from the till and cash from the waiter app are listed apart. No drawer block, and no "every drawer is closed". |
+| M-35 | Read the **Cash summary**, "Cash taken by staff member" and "Cash taken by where it was taken". | Cash taken, cash refunded (the ₹115.50 credit note), cash expenses (the ₹150 pay out) and expected cash. Each person's cash is under their name. Cash from the till and cash from the waiter app are listed apart. |
 | M-36 | Read "Invoices by series". | The till's bills and the cloud's bills (the browser takeaway) are listed as separate series. No number repeats. |
 | M-37 | Count the cash box. Take away the ₹2,000 float. Enter the rest as **Counted cash (optional)**. Press **Take Z report** and confirm. | It says Balanced, or shows the exact difference. "Close the business day?" warns that the Z is final. After confirming: "Day closed". |
 | M-38 | Open Day end again, and try Take Z report again. | The day shows as closed with the same figures. It cannot be closed twice. |

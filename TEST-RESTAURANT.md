@@ -188,7 +188,7 @@ These totals are the same at Main Outlet and at Cloud Outlet. The till and the c
 
 Both outlets take **Cash**, **Card** and **UPI**. Pay only the way the tech lead tells you.
 
-- **Cash:** play money. There is **no cash drawer** in the system any more: no float, no opening or closing, no pay in or safe drop. Cash is just a way to pay. Keep a ₹2,000 change float in a box, but the system does not know about it. At the end of the day a manager may enter one cash count.
+- **Cash:** play money. Cash is just a way to pay: nobody opens or closes anything for it. Keep a ₹2,000 change float in a box, but the system does not know about it. At the end of the day a manager may enter one cash count.
 - **UPI by QR:** the till or the POS shows a test QR for the exact amount. The payment confirms itself. Anyone who can take payment can use it.
 - **Card:** the bank's card machine is separate. On the screen you only record that the card was approved, with the **slip number**. Because no provider confirms it, it counts as "marked by hand": only someone with that right (the manager) can record it, and it shows as unconfirmed.
 - **UPI marked paid by hand** ("Guest paid by UPI · mark paid"): the same rule as card. Manager, with a slip number.

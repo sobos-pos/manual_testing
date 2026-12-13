@@ -98,7 +98,7 @@ The rules, in the order they apply: subtotal → discount → service charge (ta
 
 ## 9. Cash and the day
 
-There is no cash drawer. Cash is an ordinary payment; Day end has a **Cash summary**.
+Cash is an ordinary payment; Day end has a **Cash summary**.
 
 | ID | Check | Pass when |
 |---|---|---|

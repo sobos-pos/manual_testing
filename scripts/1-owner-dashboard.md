@@ -18,7 +18,7 @@ Main Outlet has a till; Cloud Outlet has none. Ask the tech lead which way Main 
 | O-01 | Open the dashboard link. Sign in with a wrong password once, then the right one. If asked for a code from an authenticator app, enter it. | The wrong attempt is refused with a clear message that doesn't say whether the account exists. The right one lets you in. |
 | O-02 | Look at the home page and the outlet picker. | It shows your restaurant's name. The picker lists **Main Outlet** and **Cloud Outlet**, and nothing from another restaurant. |
 | O-03 | Read every box and number on the home page, for each outlet. | Nothing shows `undefined`, `NaN`, `null`, empty boxes or strange numbers. Amounts are in rupees, written the Indian way (₹1,00,000). |
-| O-04 | Click every item in the side menu, one by one, and every tab on each page. | Each opens in about 5 seconds or less, with no error page. There is no Shifts tab and nothing about a cash drawer. Note any page that looks empty or unfinished. |
+| O-04 | Click every item in the side menu, one by one, and every tab on each page. | Each opens in about 5 seconds or less, with no error page. Note any page that looks empty or unfinished. |
 | O-05 | Open the notification bell. | Notifications are real events (a waiting order, low stock, a device offline), newest first. Opening one takes you to the right place. |
 
 ## 2. Business details
@@ -69,7 +69,7 @@ Main Outlet has a till; Cloud Outlet has none. Ask the tech lead which way Main 
 | O-32 | Ask that person to open the link, give their name, then sign in to the waiter app with their phone and a code. | They get in as a waiter at Main Outlet, and see nothing an owner sees. The invite no longer shows as pending. |
 | O-33 | Ask them to open the same invite link again. | It no longer works. |
 | O-34 | Set a till PIN for `TEST Kiran`. Try a PIN that another person already uses. | The PIN saves and works on the till within a minute or two. A PIN already in use is refused. |
-| O-35 | Open Roles & permissions. Look at Manager, Cashier and Waiter without changing them. Then create a role `TEST Captain` by copying Waiter and adding "apply a discount". Give it to `TEST Kiran`. | Manager has the right to mark payments by hand (card and hand-marked UPI); Cashier and Waiter do not (OQ-4). There are no drawer rights. The new role saves; `TEST Kiran` can now discount, at their next action. |
+| O-35 | Open Roles & permissions. Look at Manager, Cashier and Waiter without changing them. Then create a role `TEST Captain` by copying Waiter and adding "apply a discount". Give it to `TEST Kiran`. | Manager has the right to mark payments by hand (card and hand-marked UPI); Cashier and Waiter do not (OQ-4). The new role saves; `TEST Kiran` can now discount, at their next action. |
 | O-36 | Invite a second person, then cancel that invite before they use it. | The link stops working. |
 | O-37 | Remove `TEST Kiran`'s access. | They are signed out or refused at their next action in the waiter app, and their till PIN stops working. |
 | O-38 | Open Staff & Management → Roster. Add a shift for a waiter tomorrow, 11 am to 4 pm. Try to add an overlapping shift for the same person. | The shift saves and shows in the waiter's app. The overlap is refused or clearly warned. |
@@ -109,7 +109,7 @@ Do this section after other testers have sold at both outlets.
 | O-55 | Open Bills. Type a bill number into the search box; then a customer's name; then a phone number. Filter by date, payment method and status. | One search box finds bills by any of the three, across more than one day. |
 | O-56 | Open the bill for a standard order (ask the cashier for order A's bill number). | Dishes, service charge, GST, round off and **₹785** match the test restaurant page. The time is Indian time. The payment says the method, who took it and where (the till, the browser or the waiter app). |
 | O-57 | Open a card payment's bill. | It shows the slip number (and approval code, if typed), and is marked unconfirmed. |
-| O-58 | Open Credit notes, Expenses and Day end. | Credit notes with their reasons and bills. Each pay out as a cash expense with its head. Day end with the day's totals and a Cash summary. No drawers, no Shifts tab. |
+| O-58 | Open Credit notes, Expenses and Day end. | Credit notes with their reasons and bills. Each pay out as a cash expense with its head. Day end with the day's totals and a Cash summary. |
 | O-59 | Open Customers & Engagement → Guests. Search by name, then by phone. Open one guest. | Search works. You see their visits and spend, and up to three favourite dishes. |
 | O-60 | Open Reservations. Create a booking for tomorrow, 8 pm, 4 people. Change it to 9 pm. Cancel it. | Each change shows straight away and stays after a refresh. A booking for 13 people or a past date is refused. |
 | O-61 | Create a booking for today, 30 minutes from now, for 2. When the time comes, mark the party as arrived and seat it at a table. | The booking shows as seated at that table. The table shows as seated on the till. |
@@ -131,7 +131,7 @@ Do this section after other testers have sold at both outlets.
 
 | Step | Do this | Check |
 |---|---|---|
-| O-70 | Open Settings. Open each group. | Every setting has a name and a short explanation you can understand without help. No setting shows a code name. Nothing about an opening float or a cash drawer. |
+| O-70 | Open Settings. Open each group. | Every setting has a name and a short explanation you can understand without help. No setting shows a code name. |
 | O-71 | Open Order reasons. Add a cancel reason `TEST Wrong dish`. | It saves. On the till and in Cloud Outlet's POS, it appears in the reason list within a minute or two. Remove it afterwards. |
 | O-72 | Open Number series for each outlet. Look at the bill number format and the outlet's invoice code. | The format gives numbers of 16 characters or fewer. The invoice code is 3 letters or digits, and cannot be changed now that bills exist: the page says why. |
 | O-73 | Try to make the bill number format longer than 16 characters. | Refused, with the reason. Nothing is saved. |

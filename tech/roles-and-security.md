@@ -27,7 +27,7 @@ Sign in as each role and try each action, on the till, in the waiter app, in POS
 | RS-17 | See reports, the audit trail, staff and payroll | Yes | No | No | No |
 | RS-18 | Invite staff, edit roles, set till PINs | Yes | No | No | No |
 | RS-19 | Change settings, printers, kitchen stations, the floor plan | Yes | No | No | No |
-| RS-20 | Open the cash drawer, pay in, safe drop, approve a drawer difference | Nobody: these are gone. The role editor shows no drawer rights | | | |
+| RS-20 | (removed) | | | | |
 
 ## 2. Narrower roles and limits
 

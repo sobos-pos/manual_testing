@@ -43,6 +43,6 @@
 |---|---|---|
 | PC-20 | Plans: view, create `TEST Plan`, edit | Saved. A new tenant on that plan gets its features. |
 | PC-21 | Feature flags: switch one off for `TEST Spice Garden` | That tenant's apps hide or refuse the feature. Other tenants are unaffected. Switch it back. |
-| PC-22 | Tax presets, role templates, settings templates: view, create a `TEST` one, edit | Saved. A tenant created afterwards starts with them. Existing tenants do not change. No template brings back cash drawer settings. |
+| PC-22 | Tax presets, role templates, settings templates: view, create a `TEST` one, edit | Saved. A tenant created afterwards starts with them. Existing tenants do not change. |
 | PC-23 | Platform config and fleet health | Current, readable information: which tills are online, their versions, when each was last seen. No secrets shown. |
 | PC-24 | Everything you changed | Recorded with your name and the time. |

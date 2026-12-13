@@ -22,14 +22,14 @@ The whole team runs one day at Main Outlet together, from opening to closing. It
 
 Each person tells their own AI the step number if something goes wrong. The cashier, the waiter and the manager tell their AI every cash line, with who took it. One person reads the steps aloud.
 
-There is **no cash drawer.** Keep a ₹2,000 change float in a box; the system does not know about it.
+Keep a ₹2,000 change float in a box; the system does not know about it.
 
 ## Scene 1: Opening
 
 | Step | Who | Do this | Check |
 |---|---|---|---|
 | D-01 | Waiter, Kitchen | Sign in and clock in. | Both show as on shift, with the right time. |
-| D-02 | Cashier | Unlock the till with your PIN. Put the ₹2,000 float in the box. | Billing opens at once. Nothing asks for an opening float or a drawer. |
+| D-02 | Cashier | Unlock the till with your PIN. Put the ₹2,000 float in the box. | Billing opens at once. |
 | D-03 | Kitchen | Open the kitchen display. | Empty and connected. |
 | D-04 | Owner | Open the dashboard: home, Node & Devices and Staff attendance, for Main Outlet. | The till is online. No table is open. Today's sales are zero. The clock-ins are listed. |
 
@@ -126,7 +126,7 @@ The tech lead cuts the internet but leaves the restaurant's own Wi-Fi on. Keep i
 |---|---|---|---|
 | D-48 | Manager | In the dashboard, open Orders & Billing → **Day end** for Main Outlet. Read "Close the day". | The day cannot be closed yet. The booking's table (1 Filter Coffee, unpaid) is listed. Nothing else, unless the till still has sales to send. **(Cloud runs tables)** No rounds from the outage are left to sort out. |
 | D-49 | Manager, Cashier | Look for a way to carry that table forward to tomorrow. Then the cashier settles it on the till in cash, ₹100 given. | There is none (OQ-6). **To pay ₹81**, change ₹19. *Cash: Order J 81, Priya.* The list clears. |
-| D-50 | Manager | Read Payment methods, the **Cash summary**, "Cash taken by staff member" and "Cash taken by where it was taken". Ask your AI for the cash figures. | They match the table below. Card shows all of it as unconfirmed. Priya's cash and Wasim's cash are listed apart; so are the till and the waiter app. No drawer anywhere. |
+| D-50 | Manager | Read Payment methods, the **Cash summary**, "Cash taken by staff member" and "Cash taken by where it was taken". Ask your AI for the cash figures. | They match the table below. Card shows all of it as unconfirmed. Priya's cash and Wasim's cash are listed apart; so are the till and the waiter app. |
 | D-51 | Manager | Count the cash box. Take away the ₹2,000 float. Enter the rest as **Counted cash (optional)**. | If the count is ₹2,531.50, it says Balanced. If the team made a cash mistake, the difference shown is exactly that mistake. |
 | D-52 | Manager | Press **Take Z report** and confirm. | "Close the business day?" warns that the Z is final. Then "Day closed". Its figures match the table below. |
 | D-53 | Waiter, Kitchen | Clock out. | The times are right. |

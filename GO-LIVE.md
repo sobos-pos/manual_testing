@@ -81,7 +81,7 @@ On the release build:
 ## 5. The real hardware
 
 - [ ] `tech/printer.md` passed on the same printer models, paper width and connection type the pilot outlet uses.
-- [ ] The cash box opens on cash only, if the printer drives one (PR-16). There is no drawer screen to test any more.
+- [ ] The cashier has the key to the cash box. The printer no longer opens it.
 - [ ] The waiter app passed on the phone models the pilot outlet's waiters use, at the till outlet (on Wi-Fi) and at the cloud outlet (on mobile data) (DB-10 to DB-14).
 - [ ] The till passed on a PC no faster than the pilot outlet's.
 - [ ] At a pilot outlet with no till: the Kitchen screen passed on the tablets the kitchen will use, with screen sleep off, for a full service (DB-08, DB-09). If a Star CloudPRNT printer is used, CO-14 to CO-17 passed on that model.
@@ -101,7 +101,6 @@ These cannot be proved on test data. Do each once, for real, before the first gu
 - [ ] If the restaurant's own website takes orders: the embedded menu orders end to end on the live website, on a phone (G-50 to G-53).
 - [ ] The production restaurant has no demo staff, demo dishes or test bills, and its first bill number starts where the owner expects. Each outlet has its own invoice code.
 - [ ] The outlet's legal name, GSTIN, FSSAI number and address print correctly on a bill, and show on the digital receipt at an outlet with no receipt printer.
-- [ ] The server has `SOBOSS_CASH_DRAWER_ENABLED` unset (the drawer stays off).
 
 ## 7. Open questions are decided
 

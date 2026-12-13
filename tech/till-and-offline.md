@@ -17,9 +17,9 @@ Record which way Main Outlet runs (till runs tables, or Cloud runs tables) with 
 | TL-07 | Unlock as a cashier, then as a manager, and open the back office | Each sees only what their role allows. The back office opens signed in as that person, with Main Outlet only. Locking the till signs the back office out. |
 | TL-08 | Open This device as a cashier, then as a manager | The cashier cannot change device settings. A reset or un-pair asks for a manager's PIN and a clear confirmation. |
 | TL-09 | Kill the till app during a settle, then start it again | The bill is either fully paid or not paid. Never half: no payment without a bill, no bill number used twice. |
-| TL-10 | Restart the PC | The till starts by itself and returns to the lock screen. Open tables and unpaid bills are still there. Nothing asks to open a drawer. |
+| TL-10 | Restart the PC | The till starts by itself and returns to the lock screen. Open tables and unpaid bills are still there. |
 | TL-11 | Waiter phones find the till | "Find till" finds it within a few seconds with no address typed. After the till's IP address changes, the phones reconnect by themselves or after one tap. |
-| TL-12 | Look for drawer screens on the till: open float, close drawer, pay in, safe drop, X report, Z report | None is there (removed 2 to 5 Dec). Pay out records an expense paid in cash. |
+| TL-12 | Look for an X report or a Z report on the till | None is there (removed 5 Dec). Pay out records an expense paid in cash. |
 
 ## 2. Internet down (till runs tables)
 

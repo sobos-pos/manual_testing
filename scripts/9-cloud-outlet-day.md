@@ -20,7 +20,7 @@ The whole team runs one day at Cloud Outlet together, from opening to closing. C
 
 Each person tells their own AI the step number if something goes wrong, and says **"Cloud Outlet"**. The cashier, the waiter and the manager tell their AI every cash line, with who took it. One person reads the steps aloud.
 
-There is **no cash drawer.** Keep a ₹2,000 change float in a box; the system does not know about it.
+Keep a ₹2,000 change float in a box; the system does not know about it.
 
 ## Scene 1: Opening
 
@@ -28,7 +28,7 @@ There is **no cash drawer.** Keep a ₹2,000 change float in a box; the system d
 |---|---|---|---|
 | CD-01 | Waiter | Sign in to the waiter app, choose Cloud Outlet, clock in. | "Cloud ordering". No till to find. On shift with the right time. |
 | CD-02 | Kitchen | Open a Kitchen screen for Main Kitchen, one for Tandoor and one for Beverage Bar. | Each names its station, is empty and shows it is connected. |
-| CD-03 | Cashier | Sign in to the dashboard, choose Cloud Outlet, open POS. Put the ₹2,000 float in the box. | POS opens on the floor. No PIN pad, no drawer, nothing about a till. |
+| CD-03 | Cashier | Sign in to the dashboard, choose Cloud Outlet, open POS. Put the ₹2,000 float in the box. | POS opens on the floor. No PIN pad, nothing about a till. |
 | CD-04 | Owner | Open the dashboard: home and Node & Devices for Cloud Outlet. | No till is listed. The kitchen screens (and the cloud printer, if one was set up) show as connected. No table is open. Today's sales are zero. |
 
 ## Scene 2: The takeaway rush

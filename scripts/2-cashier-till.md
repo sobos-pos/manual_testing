@@ -9,7 +9,7 @@ Do each step in order. **Check** says what should happen. If it doesn't, screens
 
 **Ask the tech lead which way Main Outlet runs this round**, and tell your AI: *"Main Outlet: till runs tables"* or *"Main Outlet: Cloud runs tables"*. Checks marked **(till runs tables)** or **(Cloud runs tables)** apply only in that mode ([the test restaurant page](../TEST-RESTAURANT.md) explains them).
 
-**There is no cash drawer in the system.** Nobody opens or closes a drawer. Keep the ₹2,000 change float in your box; the system does not know about it.
+Keep the ₹2,000 change float in your box; the system does not know about it.
 
 **Printing is the tech team's job.** You don't check the paper. But if the till says a slip did not print, the sale must still go through, and the message must be clear.
 
@@ -23,8 +23,8 @@ Do each step in order. **Check** says what should happen. If it doesn't, screens
 |---|---|---|
 | C-01 | Start the till. Look at the lock screen. | It shows the outlet's name, the time and date (Indian time), whether the till is online, and the PIN pad. |
 | C-02 | Type a wrong PIN once. | The dots shake once and it is refused with a clear message. You are not let in. (Don't do this more than twice: five wrong PINs lock you out.) |
-| C-03 | Type your own PIN. You can use the screen, the keyboard or the number pad. | "Welcome back" with your name, then the till opens on **Billing**. No pop-up asks you to open a cash drawer. |
-| C-04 | Look at the side menu. | You see Billing, Guest orders, Today's bills and Kitchen, and Pay out if your role may record one. There is **no Cash drawer**. If you can change the menu's prices, staff, salaries or settings, report it. |
+| C-03 | Type your own PIN. You can use the screen, the keyboard or the number pad. | "Welcome back" with your name, then the till opens on **Billing**. |
+| C-04 | Look at the side menu. | You see Billing, Guest orders, Today's bills and Kitchen, and Pay out if your role may record one. If you can change the menu's prices, staff, salaries or settings, report it. |
 | C-05 | Lock the till, then unlock it with your PIN. | It locks at once and opens again for you. |
 | C-06 | Leave the till untouched for 6 minutes. | It locks by itself after about 5 minutes. Nothing you were doing is lost when you unlock. |
 
@@ -35,7 +35,7 @@ Do each step in order. **Check** says what should happen. If it doesn't, screens
 | C-07 | Go to Billing → Takeaway. Add **order T1** (1 Chicken Biryani, 1 Sweet Lassi). | Subtotal ₹450.00, a ₹10.00 charge for packaging, GST ₹23.00, **To pay ₹483**. No service charge. |
 | C-08 | Try to charge without a customer name. | It asks for the name. Nothing is charged. |
 | C-09 | Enter the name `TEST Ravi`, leave the phone empty. Choose Cash. Enter ₹500 as cash given. | "Give back" shows **₹17**. |
-| C-10 | Confirm the payment. | The sale completes. You see a bill number and a pickup token. The ticket reaches the kitchen display (ask the kitchen teammate, or look at Kitchen). Nothing asks about a drawer. Tell your AI the cash line. |
+| C-10 | Confirm the payment. | The sale completes. You see a bill number and a pickup token. The ticket reaches the kitchen display (ask the kitchen teammate, or look at Kitchen). Tell your AI the cash line. |
 | C-11 | Add **order T2** (1 Masala Dosa with Cheese, 1 Filter Coffee) for `TEST Anita`, with a 10-digit phone number. | Subtotal ₹260.00, packaging ₹10.00, GST ₹13.50, round off +₹0.50, **To pay ₹284**. |
 | C-12 | Choose UPI. A QR appears. Pay it with the test UPI app. | The QR shows exactly ₹284 and a 5-minute countdown. Within a few seconds of paying, the sale completes **by itself** with a new bill number and token. Nobody pressed "mark paid". |
 | C-13 | Add **order T3** (4 Chicken Biryani, 2 Veg Biryani, 6 Gulab Jamun) for `TEST Office`. | **To pay ₹2,783.** |
@@ -131,7 +131,7 @@ Needs a teammate playing the customer (script 5) and one playing the waiter (scr
 |---|---|---|
 | C-67 | Open **Pay out**. Pay out ₹150 for milk: pick an expense head, add a note. | "Recorded" as an expense paid in cash. Tell your AI: *"Cash: pay out 150, milk."* If Pay out is not in your menu, say "C-67 not there" and ask the manager to do it (M-22). |
 | C-68 | Try a pay out with no expense head, and with ₹0. | Each is refused clearly. Nothing is recorded. |
-| C-69 | Look for anything about a cash drawer, an X report or a Z report on the till. | There is none. The day is closed by the manager in the dashboard (script 6). |
+| C-69 | Look for an X report or a Z report on the till. | There is none. The day is closed by the manager in the dashboard (script 6). |
 | C-70 | Ask your AI: *"How much cash did I take today, and how much did I pay out?"* Count your box. | If you did every cash step in this script exactly once and nobody else used your box: cash taken **₹4,777** (T1 483, order A 785, order A waived 714, order D 2,000, order C share 362, order B 433), paid out ₹150. Your box holds the ₹2,000 float plus **₹4,627**. |
 
 ## 10. Mistakes a real cashier makes
