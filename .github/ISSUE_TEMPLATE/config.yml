@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Start here (how testing works)
+    url: https://github.com/sobos-pos/manual_testing/blob/main/README.md
+    about: Read this before your first report.
+  - name: Known limits
+    url: https://github.com/sobos-pos/manual_testing/blob/main/KNOWN-LIMITS.md
+    about: What is removed, not in this release, meant to be that way, known gaps and open questions.

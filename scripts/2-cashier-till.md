@@ -5,7 +5,7 @@
 **Teammates:** the manager (Meera) for C-14, C-15 and C-40. A customer and a waiter for section 7.
 **Time:** about 3 hours.
 
-Do each step in order. **Check** says what should happen. If it doesn't, screenshot and tell your AI the step number. If an option isn't on your screen, say "C-xx not there". If you can't do a step because something isn't set up, say "C-xx blocked".
+Do each step in order. **Check** says what should happen. If it doesn't, take a screenshot and tell your AI the step number: it checks the problem and gives you the text for a GitHub issue. If an option isn't on your screen, say "C-xx not there". If you can't do a step because something isn't set up, say "C-xx blocked".
 
 **Ask the tech lead which way Main Outlet runs this round**, and tell your AI: *"Main Outlet: till runs tables"* or *"Main Outlet: Cloud runs tables"*. Checks marked **(till runs tables)** or **(Cloud runs tables)** apply only in that mode ([the test restaurant page](../TEST-RESTAURANT.md) explains them).
 

@@ -5,7 +5,7 @@
 **Teammates:** a cashier (script 2) for sections 1 and 2, and a waiter (script 3) for M-09. Do section 5 at the end of a testing day, after scripts 2 and 8.
 **Time:** about 2.5 hours.
 
-Do each step in order. **Check** says what should happen. If it doesn't, screenshot and tell your AI the step number. If an option isn't on your screen, say "M-xx not there". If you can't do a step, say "M-xx blocked".
+Do each step in order. **Check** says what should happen. If it doesn't, take a screenshot and tell your AI the step number: it checks the problem and gives you the text for a GitHub issue. If an option isn't on your screen, say "M-xx not there". If you can't do a step, say "M-xx blocked".
 
 Sections 1 to 4 are at **Main Outlet**. Ask the tech lead which way it runs this round: checks marked **(till runs tables)** or **(Cloud runs tables)** apply only in that mode. Section 5 covers both outlets.
 

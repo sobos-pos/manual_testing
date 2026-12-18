@@ -6,8 +6,8 @@ Non-tech testers use the till's and POS's screens in their own scripts. **The pr
 
 ## How to use them
 
-- Each line has an ID (e.g. `PR-07`). Report bugs the same way as everyone else: screenshot plus one line to your AI, with the ID as the step.
-- Add **tech details** to every bug: the outlet, Main Outlet's mode, the failing request's address and status code, the response message, the reference code on the error, and for the till the lines from its log around that time. **Never include tokens, cookies, keys or PINs.**
+- Each line has an ID (e.g. `PR-07`). Report bugs the same way as everyone else: a GitHub issue with the bug form, with the ID as the step. Your AI can check it and write the text first.
+- Fill the issue's **Tech details** box every time: the failing request's address and status code, the response message, the reference code on the error, and for the till the lines from its log around that time. **Never include tokens, cookies, keys or PINs.**
 - Test by hand in the app. These checklists are for people, not for automation.
 - Use the standard test restaurant (`../SETUP.md`). Where a check needs a setting changed, change it, run the check, and **change it back** before non-tech testers continue.
 - Expected money figures come from [the answer sheet](../TEST-RESTAURANT.md). Any difference, even one paisa on a tax line, is a bug.
@@ -34,8 +34,8 @@ Non-tech testers use the till's and POS's screens in their own scripts. **The pr
 
 1. Before testers start: the round checklist in `../SETUP.md` section 7, including the answer check at both outlets, and tell everyone which way Main Outlet runs.
 2. Run your checklist items.
-3. Re-check the non-tech bugs you can reproduce. Add tech details to the bug file.
-4. Tech lead: update and confirm `../TRIAGE.md` (see `../HOW-IT-WORKS.md`).
+3. Re-check the non-tech issues you can reproduce. Add tech details in a comment.
+4. Tech lead: triage the new issues and update progress (`../TRIAGE.md`, `../HOW-IT-WORKS.md`).
 5. When a fix is deployed, re-check it and the features next to it.
 
 ## Finding which part is at fault

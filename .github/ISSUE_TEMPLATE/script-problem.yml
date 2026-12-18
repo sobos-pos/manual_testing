@@ -1,0 +1,64 @@
+name: A step in the kit is wrong
+description: The app behaves sensibly but a script step, a checklist item or the answer sheet says something else, or a step can't be followed.
+title: "[STEP] Script: "
+labels: ["test script", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this when you think **the kit** is wrong, not the app. If you are not sure which, use the bug report instead: a wrong report costs nothing.
+  - type: input
+    id: round
+    attributes:
+      label: Round
+      placeholder: R1 2026-12-22
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: Step or file
+      placeholder: "P-14, or TEST-RESTAURANT.md order E"
+    validations:
+      required: true
+  - type: dropdown
+    id: outlet
+    attributes:
+      label: Outlet
+      options:
+        - Main Outlet (with the till)
+        - Cloud Outlet (no till)
+        - Both
+        - Not about an outlet
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What the kit says
+      description: Quote the step or the line.
+    validations:
+      required: true
+  - type: textarea
+    id: app
+    attributes:
+      label: What the app does
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why you think the kit is wrong
+      description: For example, the screen has a new name, the option moved, or the step can't be done in this order.
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag the files into this box.
+  - type: checkboxes
+    id: secrets
+    attributes:
+      label: Before sending
+      options:
+        - label: There is no password, one-time code, PIN, key, token or real person's full phone number or email in this issue or its screenshots.
+          required: true

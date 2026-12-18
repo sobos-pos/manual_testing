@@ -5,7 +5,7 @@
 **Teammates:** a waiter (script 3, steps W-21 to W-31, or W-60 to W-66 at Cloud Outlet) for sections 2 to 4 and 8. A second customer with their own phone for section 5.
 **Time:** about 2 hours.
 
-Do each step in order. **Check** says what should happen. If it doesn't, screenshot and tell your AI the step number. If an option isn't on your screen, say "G-xx not there". If you can't do a step, say "G-xx blocked".
+Do each step in order. **Check** says what should happen. If it doesn't, take a screenshot and tell your AI the step number: it checks the problem and gives you the text for a GitHub issue. If an option isn't on your screen, say "G-xx not there". If you can't do a step, say "G-xx blocked".
 
 Sections 1 to 7 are at **Main Outlet**. Ask the tech lead which way it runs this round: checks marked **(till runs tables)** or **(Cloud runs tables)** apply only in that mode. Section 8 is at Cloud Outlet.
 

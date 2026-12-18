@@ -5,7 +5,7 @@
 **Teammates:** the kitchen (script 4, section 7) with a Kitchen screen open for each station. A customer (script 5) and a waiter (script 3, section 9) for section 7. If nobody is free, open the three Kitchen screens yourself in other browser windows signed in as the kitchen.
 **Time:** about 2.5 hours.
 
-Do each step in order. **Check** says what should happen. If it doesn't, screenshot and tell your AI the step number and say **"Cloud Outlet"**. If an option isn't on your screen, say "P-xx not there". If you can't do a step, say "P-xx blocked".
+Do each step in order. **Check** says what should happen. If it doesn't, take a screenshot and tell your AI the step number: it checks the problem and gives you the text for a GitHub issue and say **"Cloud Outlet"**. If an option isn't on your screen, say "P-xx not there". If you can't do a step, say "P-xx blocked".
 
 **The money must match the same answer sheet as Main Outlet.** If a Cloud Outlet bill differs from the till's by even ₹1, that is a bug.
 

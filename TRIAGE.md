@@ -1,62 +1,54 @@
 # Bug triage
 
-Built from `bugs/*/BUG-*.md` when the tech lead asks an AI to "update triage" (see `AGENTS.md`). The tech team edits this file directly. Rows marked **Confirmed = Yes** are not changed by the AI, except that a **Fixed** row moves to **Retest passed** or **Retest failed** when the tester records a retest.
+Bugs are **GitHub issues** in this repo, opened by testers with the issue forms. The tech team triages them with labels; nothing about a bug's status is kept in this file. This page has the saved searches, the label rules, and each round's step progress (rebuilt from `bugs/*/progress.md` when the tech lead asks an AI to "update progress", see `AGENTS.md`).
 
 Last updated: —
 Current round: —
 Main Outlet's mode this round: —
 
-## All bugs
+## Saved searches
 
-| Bug | Title | Round | Outlet | Step | App | Area | Likely fault | Priority | Effort | Owner | Status | Confirmed |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| What | Search |
+|---|---|
+| New, not triaged | [needs triage](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue+is%3Aopen+label%3A%22needs+triage%22) |
+| Open P0 | [P0](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue+is%3Aopen+label%3AP0) |
+| Open P1 | [P1](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue+is%3Aopen+label%3AP1) |
+| Open P2 and P3 | [P2](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue+is%3Aopen+label%3AP2) · [P3](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue+is%3Aopen+label%3AP3) |
+| Fixed, waiting for a retest | [status: fixed](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3A+fixed%22) |
+| Retest failed | [status: retest failed](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3A+retest+failed%22) |
+| Waiting for the owner | [status: needs owner decision](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3A+needs+owner+decision%22) |
+| Known gaps | [known gap](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue+label%3A%22known+gap%22) |
+| The kit is wrong | [test script](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue+is%3Aopen+label%3A%22test+script%22) |
+| One round | add the round name to any search, e.g. `"R1 2026-12-22"` |
+| One area or outlet | add `label:"area: Till"`, `label:"outlet: Cloud"` and so on |
 
-## Summary
+## Labels
 
-### Open bugs by priority
+The bug form adds `bug` and `needs triage` by itself; the script form adds `test script` and `needs triage`. The tech team adds the rest. Create them once with the commands in `SETUP.md` section 5.
 
-| P0 | P1 | P2 | P3 | Total |
-|---|---|---|---|---|
-| 0 | 0 | 0 | 0 | 0 |
-
-### Open bugs by area and priority
-
-| Area | P0 | P1 | P2 | P3 |
-|---|---|---|---|---|
-| Till | 0 | 0 | 0 | 0 |
-| Kitchen display | 0 | 0 | 0 | 0 |
-| Kitchen screen | 0 | 0 | 0 | 0 |
-| Waiter app | 0 | 0 | 0 | 0 |
-| Dashboard | 0 | 0 | 0 | 0 |
-| Guest pages | 0 | 0 | 0 | 0 |
-| Console | 0 | 0 | 0 | 0 |
-| Printer | 0 | 0 | 0 | 0 |
-
-### Open bugs by outlet
-
-| Main Outlet (till runs tables) | Main Outlet (Cloud runs tables) | Cloud Outlet | Both or neither |
-|---|---|---|---|
-| 0 | 0 | 0 | 0 |
-
-### Open bugs by likely fault
-
-| Till | Backend | Sync | Screen | Printer | Setup or data | Not sure |
-|---|---|---|---|---|---|---|
-| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-
-### Known gaps and open questions hit
-
-| ID | Bugs | Steps |
+| Group | Labels | Rule |
 |---|---|---|
+| Priority | `P0` `P1` `P2` `P3` | Exactly one, once confirmed. Meanings in `HOW-IT-WORKS.md` |
+| Area | `area: Till` `area: Kitchen display` `area: Kitchen screen` `area: Waiter app` `area: Dashboard` `area: Guest pages` `area: Console` `area: Printer` | Where the tester was |
+| Outlet | `outlet: Main (till runs tables)` `outlet: Main (Cloud runs tables)` `outlet: Cloud` `outlet: both or neither` | From the form |
+| Likely fault | `fault: Till` `fault: Backend` `fault: Sync` `fault: Screen` `fault: Printer` `fault: Setup or data` | Set by the tech team; leave off when unsure |
+| Effort | `effort: XS` `effort: S` `effort: M` `effort: L` `effort: XL` | Developer's estimate |
+| Status | `status: confirmed` `status: in progress` `status: fixed` `status: retest passed` `status: retest failed` `status: needs owner decision` | One at a time; remove `needs triage` when you confirm |
+| Other | `known gap` | A KG from `KNOWN-LIMITS.md`; the KG id is in the title |
 
-### Waiting for a retest
+**Owner** is the issue's assignee. **Round** is in the issue body; use a milestone per round if you want a board.
 
-| Bug | Fixed in | Tester |
-|---|---|---|
+## Daily triage
 
-### Script progress this round
+1. Open **needs triage**. For each issue: reproduce if unsure, set priority, area, outlet, likely fault and effort, assign an owner, swap `needs triage` for `status: confirmed`.
+2. **Duplicate:** comment "Duplicate of #n" and close it as a duplicate. **Not a bug:** explain in a comment, close it as "not planned", and add the case to `KNOWN-LIMITS.md` if others will hit it. **The kit is wrong:** fix the step (`AGENTS.md`, last section) and close the issue with the commit.
+3. When a fix is deployed: `status: fixed`, and a comment naming the build (e.g. "Fixed in test, frontend a1b2c3d, till 1.0.4"). The tester retests and comments.
+4. Retest comment says passed: `status: retest passed`, then close. Failed: `status: retest failed`, back to the owner.
+5. Ask an AI to "update progress" and chase the **Blocked** and not-run steps below.
 
-Steps counted from each file (kit version 2, 8 December 2026); results are the latest per step for the current round, across all testers. A step run in both of Main Outlet's modes counts once per mode in the round it was run.
+## Script progress this round
+
+Steps counted from each file (kit version 3, 18 December 2026); results are the latest per step for the current round, across all testers. A step run in both of Main Outlet's modes counts once per mode in the round it was run. A step marked "(removed)" is not counted.
 
 | Script or checklist | Steps | Pass | Fail | Known | Not there | Blocked | Skipped | Not run |
 |---|---|---|---|---|---|---|---|---|
@@ -82,7 +74,7 @@ Steps counted from each file (kit version 2, 8 December 2026); results are the l
 | Devices and browsers (DB) | 29 | 0 | 0 | 0 | 0 | 0 | 0 | 29 |
 | Platform console (PC) | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 24 |
 
-### Screens with the most open bugs
+## Failed steps this round
 
-| Screen | App | Open bugs | Highest priority |
-|---|---|---|---|
+| Step | Issues | Tester |
+|---|---|---|

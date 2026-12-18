@@ -5,7 +5,7 @@
 **Teammates:** a cashier (script 2 or 8) or a waiter (script 3) to send you orders. Agree which orders they send and when.
 **Time:** about 1.5 hours, of which 20 minutes is waiting for one ticket to turn late.
 
-Do each step in order. **Check** says what should happen. If it doesn't, screenshot and tell your AI the step number. If an option isn't on your screen, say "K-xx not there". If you can't do a step, say "K-xx blocked".
+Do each step in order. **Check** says what should happen. If it doesn't, take a screenshot and tell your AI the step number: it checks the problem and gives you the text for a GitHub issue. If an option isn't on your screen, say "K-xx not there". If you can't do a step, say "K-xx blocked".
 
 Sections 1 to 6 are at **Main Outlet**. Ask the tech lead which way it runs this round: checks marked **(till runs tables)** or **(Cloud runs tables)** apply only in that mode. Either way the till's kitchen display shows the tickets.
 

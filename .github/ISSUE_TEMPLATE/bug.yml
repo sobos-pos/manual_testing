@@ -1,0 +1,200 @@
+name: Bug report
+description: Something in SOBOS did not do what a script step, the answer sheet or common sense says it should.
+title: "[STEP] "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **One bug per issue.** Replace `[STEP]` in the title with the step number, then say what is wrong in plain words, for example:
+        `[C-30] Order A bill shows ₹790, should be ₹785`
+
+        Before you send it:
+        - Search the [open and closed issues](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue) for the same problem. If it is there, add a comment with your round, step, outlet and screenshot instead of opening a new issue.
+        - Check [known limits](https://github.com/sobos-pos/manual_testing/blob/main/KNOWN-LIMITS.md). Things that are removed, not in this release or meant to be that way are not bugs.
+        - **Never** put a password, one-time code, PIN, key, token or a real person's full phone number or email in the issue or a screenshot. Crop it out first. (On the test server, sign-in codes may show on screen: crop them out.)
+  - type: input
+    id: round
+    attributes:
+      label: Round
+      description: The round name the tech lead gave you.
+      placeholder: R1 2026-12-22
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: Script step
+      description: The step ID from your script or checklist, or "Not in a script".
+      placeholder: C-30
+    validations:
+      required: true
+  - type: dropdown
+    id: outlet
+    attributes:
+      label: Outlet
+      options:
+        - Main Outlet (with the till)
+        - Cloud Outlet (no till)
+        - Both
+        - Not about an outlet
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Main Outlet's mode this round
+      options:
+        - Till runs tables
+        - Cloud runs tables
+        - Not sure
+        - Not at Main Outlet
+    validations:
+      required: true
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - Owner dashboard
+        - Till
+        - POS in a browser
+        - Waiter app
+        - Kitchen display (on the till)
+        - Kitchen screen (in a browser)
+        - Customer ordering (guest phone)
+        - Website ordering
+        - Booking page
+        - Platform console
+        - Printer or printed paper
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: Screen
+      placeholder: "POS → Dine in → table 4 → Settle"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: "Till PC, Windows 11 / Android phone, waiter app / iPhone, Safari / laptop, Chrome"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Signed in as
+      description: The role only, never the login.
+      options:
+        - Owner
+        - Manager
+        - Cashier
+        - Waiter
+        - Kitchen
+        - Customer (guest phone)
+        - Platform admin
+        - A TEST role created for a step
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: Bill, table or order
+      description: Write "None" if it is not about one.
+      placeholder: "Table 4, order A, bill KOR-2627-000042"
+    validations:
+      required: true
+  - type: input
+    id: amount
+    attributes:
+      label: Amount expected / amount seen
+      description: Write "None" if it is not about money.
+      placeholder: "₹785 / ₹790"
+    validations:
+      required: true
+  - type: dropdown
+    id: internet
+    attributes:
+      label: Internet at the time
+      options:
+        - "On"
+        - "Off"
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often
+      options:
+        - Every time
+        - Sometimes
+        - Once
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How bad
+      options:
+        - I can't continue
+        - I can work around it
+        - It looks wrong or is confusing
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What I did
+      placeholder: |
+        1. Seated 2 guests at table 4 and added order A.
+        2. Sent it to the kitchen.
+        3. Tapped Print bill.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What I expected
+      description: Quote the step's Check, or the answer sheet.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Copy any error text and reference code exactly as shown.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video
+      description: Drag the files into this box. Draw a circle on the problem if you can. Videos up to 20 MB, or paste a link.
+  - type: input
+    id: known
+    attributes:
+      label: Known gap or open question
+      description: If your AI or KNOWN-LIMITS.md matched it to a KG or OQ number, write it here. Otherwise leave it empty.
+      placeholder: KG-1
+  - type: input
+    id: guess
+    attributes:
+      label: AI's triage guess (the tech team decides)
+      description: "Area / likely fault / priority, from your AI. Leave empty if you have none."
+      placeholder: "Till / Till / P0"
+  - type: textarea
+    id: tech
+    attributes:
+      label: Tech details (tech team only)
+      description: The failing request's address and status code, the response message, the reference code, till log lines. No tokens, cookies, keys or PINs.
+  - type: checkboxes
+    id: secrets
+    attributes:
+      label: Before sending
+      options:
+        - label: There is no password, one-time code, PIN, key, token or real person's full phone number or email in this issue or its screenshots.
+          required: true

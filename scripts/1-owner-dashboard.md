@@ -5,7 +5,7 @@
 **Teammates:** a cashier at the till for O-46 and O-54. A new staff member with their own phone for O-31 to O-37. A waiter for O-28.
 **Time:** about 3 hours. Sections 1 to 7 on the first day; sections 8 to 12 on a later day, after the others have sold something at both outlets.
 
-Do each step in order. **Check** says what should happen. If it doesn't, screenshot and tell your AI the step number. If an option isn't on your screen, say "O-xx not there". If you can't do a step, say "O-xx blocked".
+Do each step in order. **Check** says what should happen. If it doesn't, take a screenshot and tell your AI the step number: it checks the problem and gives you the text for a GitHub issue. If an option isn't on your screen, say "O-xx not there". If you can't do a step, say "O-xx blocked".
 
 **Never change the standard menu, tables, staff, roles or settings.** Everything you create or change starts with `TEST`. Other testers are checking totals against the standard prices while you work.
 

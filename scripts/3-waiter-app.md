@@ -5,7 +5,7 @@
 **Teammates:** a customer (script 5) for sections 4 and 9, the kitchen (script 4) for sections 5 and 9, the manager for W-33, W-34 and W-44, and the cashier for W-44. If nobody is free, mark those steps blocked.
 **Time:** about 3 hours. Sections 1 to 8 are at Main Outlet; section 9 is at Cloud Outlet.
 
-Do each step in order. **Check** says what should happen. If it doesn't, screenshot and tell your AI the step number. If an option isn't on your screen, say "W-xx not there". If you can't do a step, say "W-xx blocked".
+Do each step in order. **Check** says what should happen. If it doesn't, take a screenshot and tell your AI the step number: it checks the problem and gives you the text for a GitHub issue. If an option isn't on your screen, say "W-xx not there". If you can't do a step, say "W-xx blocked".
 
 **Ask the tech lead which way Main Outlet runs this round.** Checks marked **(till runs tables)** or **(Cloud runs tables)** apply only in that mode.
 

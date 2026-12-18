@@ -1,6 +1,6 @@
 # Go-live sign-off
 
-SoBoss goes to a real restaurant only when every condition on this page is met on the **release build**: the exact versions written in the final round's record in `SETUP.md` section 2. A fix after that means a new build, a new round, and this page again.
+SOBOS goes to a real restaurant only when every condition on this page is met on the **release build**: the exact versions written in the final round's record in `SETUP.md` section 2. A fix after that means a new build, a new round, and this page again.
 
 Ask an AI "go-live check" (see `AGENTS.md`) for a report of what stands in the way. People tick the boxes; the AI does not.
 
@@ -31,8 +31,8 @@ A pilot outlet with no till needs a build with Cloud Outlet support. `main` of 5
 - [ ] No open P1.
 - [ ] Every P0 ever raised has **Retest passed**, by the tester who found it.
 - [ ] The owner has read the list of open P2 bugs and accepts going live with them.
-- [ ] No bug is waiting as "Needs owner decision".
-- [ ] Every **Known gap** bug is answered in section 8: built and retested, or accepted by the owner for the pilot.
+- [ ] No issue is labelled `status: needs owner decision`.
+- [ ] Every issue labelled `known gap` is answered in section 8: built and retested, or accepted by the owner for the pilot.
 
 ## 3. The money is right
 

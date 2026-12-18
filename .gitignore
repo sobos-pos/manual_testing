@@ -10,3 +10,5 @@ desktop.ini
 # Never commit secrets
 *.env
 .env*
+# Screenshots for the AI stay on the tester's computer; they go into the issue
+bugs/*/inbox/

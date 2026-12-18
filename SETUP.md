@@ -120,6 +120,52 @@ Set these in Dashboard → Settings (search for the name), **at both outlets**. 
 - The seeded Manager otherwise has the same access as the Owner. `tech/roles-and-security.md` RS-21 creates a narrower outlet-only role to test the difference.
 - For `tech/roles-and-security.md` you also need a second organisation and a platform admin login. `tech/edge-cases.md` needs a third, `TEST` outlet it may deactivate.
 
+**GitHub.** Keep this repo private. Settings → General → Features: **Issues** on. Invite each tester's GitHub account with **Write** access (they open issues, and their AI pushes their progress). Developers who fix bugs need at least **Triage** so issues can be assigned to them.
+
+Create the labels once, with the [GitHub CLI](https://cli.github.com/) signed in as someone with admin access (`gh auth login`). The issue forms add `bug`, `test script` and `needs triage` by themselves, but only if those labels exist.
+
+```bash
+gh label create "bug" -c d73a4a -R sobos-pos/manual_testing
+gh label create "test script" -c c5def5 -R sobos-pos/manual_testing
+gh label create "needs triage" -c fbca04 -R sobos-pos/manual_testing
+gh label create "P0" -c b60205 -R sobos-pos/manual_testing
+gh label create "P1" -c d93f0b -R sobos-pos/manual_testing
+gh label create "P2" -c e99695 -R sobos-pos/manual_testing
+gh label create "P3" -c f9d0c4 -R sobos-pos/manual_testing
+gh label create "area: Till" -c 1d76db -R sobos-pos/manual_testing
+gh label create "area: Kitchen display" -c 1d76db -R sobos-pos/manual_testing
+gh label create "area: Kitchen screen" -c 1d76db -R sobos-pos/manual_testing
+gh label create "area: Waiter app" -c 1d76db -R sobos-pos/manual_testing
+gh label create "area: Dashboard" -c 1d76db -R sobos-pos/manual_testing
+gh label create "area: Guest pages" -c 1d76db -R sobos-pos/manual_testing
+gh label create "area: Console" -c 1d76db -R sobos-pos/manual_testing
+gh label create "area: Printer" -c 1d76db -R sobos-pos/manual_testing
+gh label create "outlet: Main (till runs tables)" -c 0e8a16 -R sobos-pos/manual_testing
+gh label create "outlet: Main (Cloud runs tables)" -c 0e8a16 -R sobos-pos/manual_testing
+gh label create "outlet: Cloud" -c 0e8a16 -R sobos-pos/manual_testing
+gh label create "outlet: both or neither" -c 0e8a16 -R sobos-pos/manual_testing
+gh label create "fault: Till" -c 5319e7 -R sobos-pos/manual_testing
+gh label create "fault: Backend" -c 5319e7 -R sobos-pos/manual_testing
+gh label create "fault: Sync" -c 5319e7 -R sobos-pos/manual_testing
+gh label create "fault: Screen" -c 5319e7 -R sobos-pos/manual_testing
+gh label create "fault: Printer" -c 5319e7 -R sobos-pos/manual_testing
+gh label create "fault: Setup or data" -c 5319e7 -R sobos-pos/manual_testing
+gh label create "effort: XS" -c bfdadc -R sobos-pos/manual_testing
+gh label create "effort: S" -c bfdadc -R sobos-pos/manual_testing
+gh label create "effort: M" -c bfdadc -R sobos-pos/manual_testing
+gh label create "effort: L" -c bfdadc -R sobos-pos/manual_testing
+gh label create "effort: XL" -c bfdadc -R sobos-pos/manual_testing
+gh label create "status: confirmed" -c 006b75 -R sobos-pos/manual_testing
+gh label create "status: in progress" -c 006b75 -R sobos-pos/manual_testing
+gh label create "status: fixed" -c 0e8a16 -R sobos-pos/manual_testing
+gh label create "status: retest passed" -c 0e8a16 -R sobos-pos/manual_testing
+gh label create "status: retest failed" -c b60205 -R sobos-pos/manual_testing
+gh label create "status: needs owner decision" -c 000000 -R sobos-pos/manual_testing
+gh label create "known gap" -c 7057ff -R sobos-pos/manual_testing
+```
+
+If `bug` already exists (GitHub creates it with new repos), that line fails harmlessly.
+
 ## 6. Equipment
 
 | Station | What it needs |
@@ -147,6 +193,6 @@ Links to send each tester privately: dashboard, platform console (tech only), th
 ## 8. After every round
 
 1. All tables closed at both outlets, and each outlet's day closed in Day end (Take Z report).
-2. Run "update triage" (`HOW-IT-WORKS.md`).
-3. Before the next round, mark fixed bugs **Fixed** so testers know what to re-check.
+2. Triage every open issue, then ask an AI to "update progress" (`HOW-IT-WORKS.md`).
+3. Before the next round, label fixed issues **status: fixed** with the build in a comment, so testers know what to re-check.
 4. **(Cloud runs tables)** To stop, wait until the cloud holds the outlet with no open tables, then switch it back as the runbook says.

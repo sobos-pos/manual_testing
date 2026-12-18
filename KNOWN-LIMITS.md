@@ -64,7 +64,7 @@ These existed when the kit was first written and were taken out on purpose.
 
 ## Known gaps: report once, then carry on
 
-These are real gaps in the current build. If you hit one, report it the first time (put the KG number in the title) and tell your AI it is a known gap. After that, record the step as **Known**.
+These are real gaps in the current build. If you hit one, open an issue the first time (the KG number in the title and in the form's "Known gap or open question" box), unless one is already open. After that, record the step as **Known** with that issue's number.
 
 | ID | Gap | Where you meet it |
 |---|---|---|
@@ -78,7 +78,7 @@ These are real gaps in the current build. If you hit one, report it the first ti
 
 ## Open questions: report it once, then carry on
 
-These are being decided by the owner. If you hit one, report it the first time and tell your AI it is a known open question.
+These are being decided by the owner. If you hit one, open an issue the first time (the OQ number in the title and in the form's "Known gap or open question" box), unless one is already open. After that, record the step as **Known**.
 
 | ID | Question | Where you meet it |
 |---|---|---|
