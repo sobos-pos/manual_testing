@@ -52,14 +52,14 @@ Steps counted from each file (kit version 3, 18 December 2026); results are the 
 
 | Script or checklist | Steps | Pass | Fail | Known | Not there | Blocked | Skipped | Not run |
 |---|---|---|---|---|---|---|---|---|
-| 1 Owner (O) | 79 | 0 | 0 | 0 | 0 | 0 | 0 | 79 |
+| 1 Owner (O) | 86 | 0 | 0 | 0 | 0 | 0 | 0 | 86 |
 | 2 Cashier at the till (C) | 75 | 0 | 0 | 0 | 0 | 0 | 0 | 75 |
 | 3 Waiter (W) | 77 | 0 | 0 | 0 | 0 | 0 | 0 | 77 |
 | 4 Kitchen (K) | 42 | 0 | 0 | 0 | 0 | 0 | 0 | 42 |
 | 5 Customer (G) | 53 | 0 | 0 | 0 | 0 | 0 | 0 | 53 |
 | 6 Manager (M) | 45 | 0 | 0 | 0 | 0 | 0 | 0 | 45 |
 | 7 Full day at Main Outlet (D) | 56 | 0 | 0 | 0 | 0 | 0 | 0 | 56 |
-| 8 Counter at Cloud Outlet (P) | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 48 |
+| 8 Counter at Cloud Outlet (P) | 50 | 0 | 0 | 0 | 0 | 0 | 0 | 50 |
 | 9 Full day at Cloud Outlet (CD) | 41 | 0 | 0 | 0 | 0 | 0 | 0 | 41 |
 | 10 Menu (MN) | 45 | 0 | 0 | 0 | 0 | 0 | 0 | 45 |
 | 11 Stock and purchasing (IN) | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 48 |
@@ -68,17 +68,17 @@ Steps counted from each file (kit version 3, 18 December 2026); results are the 
 | 14 Reports and setup (RA) | 47 | 0 | 0 | 0 | 0 | 0 | 0 | 47 |
 | 15 Settings (S) | 46 | 0 | 0 | 0 | 0 | 0 | 0 | 46 |
 | Printer (PR) | 40 | 0 | 0 | 0 | 0 | 0 | 0 | 40 |
-| Till, offline and takeover (TL, OF, XO, AL, TM, CL) | 62 | 0 | 0 | 0 | 0 | 0 | 0 | 62 |
-| Sync and reconciliation (SY) | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 28 |
+| Till, offline and takeover (TL, OF, XO, AL, TM, CL) | 64 | 0 | 0 | 0 | 0 | 0 | 0 | 64 |
+| Sync and reconciliation (SY) | 30 | 0 | 0 | 0 | 0 | 0 | 0 | 30 |
 | Money and tax (MT) | 63 | 0 | 0 | 0 | 0 | 0 | 0 | 63 |
 | Kitchen display (KD) | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 21 |
-| Cloud Outlet (CO) | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 34 |
+| Cloud Outlet (CO) | 31 | 0 | 0 | 0 | 0 | 0 | 0 | 31 |
 | Guest ordering and security (GS) | 47 | 0 | 0 | 0 | 0 | 0 | 0 | 47 |
-| Payments and messages (PM) | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 28 |
-| Roles and security (RS) | 49 | 0 | 0 | 0 | 0 | 0 | 0 | 49 |
-| Edge cases (EC) | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 33 |
+| Payments and messages (PM) | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 33 |
+| Roles and security (RS) | 51 | 0 | 0 | 0 | 0 | 0 | 0 | 51 |
+| Edge cases (EC) | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 36 |
 | Devices and browsers (DB) | 29 | 0 | 0 | 0 | 0 | 0 | 0 | 29 |
-| Platform console (PC) | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 24 |
+| Platform console (PC) | 38 | 0 | 0 | 0 | 0 | 0 | 0 | 38 |
 
 ## Failed steps this round
 

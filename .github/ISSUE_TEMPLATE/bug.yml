@@ -34,8 +34,8 @@ body:
     attributes:
       label: Outlet
       options:
-        - Main Outlet (with the till)
-        - Cloud Outlet (no till)
+        - Main Outlet (Local + Cloud, with the till)
+        - Cloud Outlet (Cloud only, no till)
         - Both
         - Not about an outlet
     validations:
