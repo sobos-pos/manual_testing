@@ -6,20 +6,22 @@ Never put a link, login, PIN, key or token in this repo. Send them to each teste
 
 ## 1. Which build, and which mode
 
-What the kit tests depends on the build. As of 8 December 2026:
+Test on the **test server**. It is built from the `test` branch of both product repositories and redeploys by itself when that branch moves, so write the exact commits in the round record (section 2) at the start of every round. As of 18 December 2026:
 
-| Build | What it has | What it lacks |
-|---|---|---|
-| `main` (backend `7c6a6a1`, frontend `6a6b14b`, 5 Dec) | Cash as an ordinary payment; X/Z printing and carry forward removed; Day end with Cash summary; payment attribution; pay outs as expenses; credit note pop-up and per-dish cap; one bill search box; one PIN pad; guest redesign; website embed | **No Cloud Outlet support**: no Kitchen screen, no cloud printer, no tables in POS at an outlet with no till, no waiter app cloud mode. No decision 14 (hand-marked payments), no "unconfirmed", no `C`/`L` invoice series, no "Till lost" |
-| `claude/later-wave` (backend `836db4d`, frontend `24d69f2`, 6 Dec) | `main` plus all of the above for Cloud Outlet, and POS Billing on one screen at every width | Cloud runs tables |
-| `codex/cloud-first-execution` (backend `d77e402`, frontend `f0f6d58`, 7 Dec; not merged to `main`) | `claude/later-wave` plus Cloud runs tables at a till outlet | Nothing is switched on by default. The switch is a shell step on the server |
+| Build | What it has |
+|---|---|
+| `test` (backend `f12cfdd`, frontend `a0f371ba`, 17 Dec) | Everything the kit tests: both outlets; Cloud runs tables (merged 9 Dec, switched per outlet by a shell step); the stored outlet mode (12 Dec); no cash drawer (13 Dec); POS design A and one Settle dialog (9 and 17 Dec); feature switches (15 Dec); AI credits; browser bill print and PDF share |
 
-On `main`, every Cloud Outlet step is **blocked**: scripts 8 and 9, script 3 section 9, script 4 section 7, script 5 section 8 and `tech/cloud-outlet.md`. Tell the testers before they start.
+`dev` is ahead of `test` and changes daily: never test on it. `prod` is the live server: never test on it either.
+
+**Outlet mode.** Every outlet stores its mode: **Local + Cloud** (a till may be paired) or **Cloud only** (it never has a till). It is chosen when the outlet is made, and only the platform operator can change it, in the console, with a reason. The test server may still show the old labels in places.
+
+**Feature switches.** The test server locks features that are not finished: they show with a lock and a reason, never hidden. Check the console's Features page for the test organisation before each round: the kit expects the defaults (`KNOWN-LIMITS.md`, "Not in this release"). Switch a feature on only when a step says so (AI credits in `tech/platform-console.md`, guest payment in `tech/guest-ordering-security.md` section 6), and switch it back off after.
 
 **Main Outlet's mode.** Each round runs Main Outlet one way:
 
 - **(till runs tables):** the default. Nothing to do.
-- **(Cloud runs tables):** only on the cloud-first build, and only on a staging server you control. Follow `backend_api/implementation_docs/runbooks/cloud-first-first-device-drill.md` sections 1 to 4: PostgreSQL 17 or later; QR verification `waiter_qr`; guests paying from their phones off. **The runbook switches only a fresh till outlet that has never traded**, so for these rounds build a fresh till outlet exactly like Main Outlet (section 3), pair the till to it, switch it, and use it as "Main Outlet" for the round. Never switch an outlet while the till holds it.
+- **(Cloud runs tables):** only on a server you control, such as the test server. Follow `backend_api/implementation_docs/runbooks/cloud-first-first-device-drill.md` sections 1 to 4: PostgreSQL 17 or later; QR verification `waiter_qr`; guests paying from their phones off. **The runbook switches only a fresh till outlet that has never traded**, so for these rounds build a fresh till outlet exactly like Main Outlet (section 3), pair the till to it, switch it, and use it as "Main Outlet" for the round. Never switch an outlet while the till holds it.
 
 ## 2. Round record
 
@@ -37,7 +39,7 @@ Fill this in at the start of every round and keep it with the results. It holds 
 | PostgreSQL version (Cloud runs tables only) | | | |
 | Internet at the test site (provider, speed); backup hotspot | | | |
 | Till PC, printer models, connection type | | | |
-| Kitchen screen tablets, cloud printer model | | | |
+| Kitchen screen tablets | | | |
 | Phones used for the waiter app | | | |
 | Answer check passed at both outlets (section 7) | | | |
 
@@ -55,12 +57,12 @@ It prints demo logins and till PINs. Keep that output private. Pair the till to 
 
 **Cloud Outlet.** There is no seed for it yet. Build it by hand in the same organisation:
 
-1. Business & Branches: add an outlet named `Cloud Outlet` with its own 3-character invoice code.
+1. Add an outlet named `Cloud Outlet` with its own 3-character invoice code, as **Cloud only**: in the console's onboarding, or in Business & Branches (outlets added there start Cloud only). Check the console shows it as Cloud only and Main Outlet as Local + Cloud.
 2. The same menu, prices, extras and Rooftop price list as Main Outlet. Check every price against `TEST-RESTAURANT.md`.
 3. Tables & Floor: Main Hall (tables 1 to 8) and Rooftop (R1 to R4), with the same seats.
-4. Node & Devices → Kitchen stations: Main Kitchen, Tandoor, Beverage Bar, with the same dishes going to each. Add a cloud printer only if you have a Star CloudPRNT printer (`tech/cloud-outlet.md`).
+4. Node & Devices → Kitchen stations: Main Kitchen, Tandoor, Beverage Bar, with the same dishes going to each. There is no cloud printer at a Cloud only outlet.
 5. Give every tester's login access to Cloud Outlet as well.
-6. **Never pair a till to it.** An outlet with no active till is a cloud outlet; pairing one makes it a till outlet.
+6. A till can't be paired to it: registering one is refused (`outlet_cloud_only`). Don't change its mode.
 
 If you build anything by hand, match every name and price exactly. One wrong price makes every tester report a wrong total.
 
@@ -172,7 +174,7 @@ If `bug` already exists (GitHub creates it with new repos), that line fails harm
 |---|---|
 | Till (Main Outlet) | A PC with the till app installed and paired to Main Outlet as the Front Counter. Receipt printer, kitchen printer and any cash box kick are yours to connect and test (`tech/printer.md`). Non-tech testers use the till's screens; they do not test the printer. |
 | Kitchen (Main Outlet) | The till's kitchen display, on a second screen if you have one. |
-| Kitchen (Cloud Outlet) | Three tablets or browser windows, one Kitchen screen per station, **with screen sleep turned off** (a sleeping screen stops Cloud Outlet taking orders for its station). A Star CloudPRNT printer if you have one. |
+| Kitchen (Cloud Outlet) | Three tablets or browser windows, one Kitchen screen per station, **with screen sleep turned off** (a sleeping screen still lets orders through, but the cooks don't see them until it wakes). |
 | Counter (Cloud Outlet) | A laptop or tablet with the dashboard link, for POS. |
 | Waiters | Two Android phones with the waiter app, on Main Outlet's Wi-Fi, with mobile data for Cloud Outlet. |
 | Owner and manager | A laptop each, with the dashboard link. |

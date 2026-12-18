@@ -1,6 +1,6 @@
 # Guest ordering and security checklist
 
-Guest phones are the only part of SoBoss that anyone on the internet can reach. These checks prove that only a guest a waiter has paired, at that table, can send food to the kitchen.
+Guest phones are the only part of SOBOS that anyone on the internet can reach. These checks prove that only a guest a waiter has paired, at that table, can send food to the kitchen.
 
 **Setup:** two phones for guests (on mobile data, not the restaurant's Wi-Fi), one waiter phone, printed QR stickers for tables 3 and 4 at both outlets. "How guests prove they are seated": Main Outlet **(till runs tables)** QR code or table PIN; Main Outlet **(Cloud runs tables)** and Cloud Outlet, QR code only (`../SETUP.md`). Run sections 1 and 3 at both outlets.
 
@@ -69,7 +69,7 @@ Only if a test website was added in Dashboard → Tables & Floor → Website.
 
 ## 6. Guests paying from their phones
 
-**Off for this release** (owner decision O-5 keeps it off). Run only if the owner asks. Turn "Guests pay from their phones" on for this session, use Razorpay in test mode, and turn it **off** afterwards. Never at Main Outlet while the cloud runs the tables.
+**Off for this release** (owner decision O-5 keeps it off). On the test server it is the **Guest payment** feature, off by default and meant for outlets without a till. Run only if the owner asks: the platform admin switches it on for the test organisation in the console's Features page, then turn "Guests pay from their phones" on for this session, use Razorpay in test mode, and turn both **off** afterwards. Run it at Cloud Outlet. Never at Main Outlet while the cloud runs the tables.
 
 | ID | Check | Pass when |
 |---|---|---|
@@ -83,7 +83,7 @@ Only if a test website was added in Dashboard → Tables & Floor → Website.
 
 ## 7. Takeaway by QR
 
-Only if the outlet takes guest takeaway orders.
+**Not in this release.** The guest takeaway QR feature is locked on the test server (`KNOWN-LIMITS.md`, "Not in this release"). Record GS-44 to GS-47 as Skipped unless the owner switches it on. Check only that the counter's takeaway in POS is unaffected.
 
 | ID | Check | Pass when |
 |---|---|---|

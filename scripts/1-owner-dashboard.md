@@ -18,7 +18,9 @@ Main Outlet has a till; Cloud Outlet has none. Ask the tech lead which way Main 
 | O-01 | Open the dashboard link. Sign in with a wrong password once, then the right one. If asked for a code from an authenticator app, enter it. | The wrong attempt is refused with a clear message that doesn't say whether the account exists. The right one lets you in. |
 | O-02 | Look at the home page and the outlet picker. | It shows your restaurant's name. The picker lists **Main Outlet** and **Cloud Outlet**, and nothing from another restaurant. |
 | O-03 | Read every box and number on the home page, for each outlet. | Nothing shows `undefined`, `NaN`, `null`, empty boxes or strange numbers. Amounts are in rupees, written the Indian way (₹1,00,000). |
+| O-80 | Look at the top of the home page for each outlet. | A card says how the outlet runs: Main Outlet **Local + Cloud**, Cloud Outlet **Cloud only**. At Main Outlet only: a health line such as "1 PC online · 1 printer offline" that opens Node & Devices, and a "Finish setting up" list of six steps until all are done. Neither shows at Cloud Outlet. |
 | O-04 | Click every item in the side menu, one by one, and every tab on each page. | Each opens in about 5 seconds or less, with no error page. Note any page that looks empty or unfinished. |
+| O-81 | Find a page for a feature that is not in this release, such as Loyalty, Gift cards or Offers (`KNOWN-LIMITS.md`). | It is shown with a lock and a short reason, not hidden and not broken. Nothing on it can be saved. A feature that is in this release never shows a lock. |
 | O-05 | Open the notification bell. | Notifications are real events (a waiting order, low stock, a device offline), newest first. Opening one takes you to the right place. |
 
 ## 2. Business details
@@ -29,6 +31,7 @@ Main Outlet has a till; Cloud Outlet has none. Ask the tech lead which way Main 
 | O-07 | Add the word `TEST` to the end of Main Outlet's address line. Save. Refresh. | The change is still there. Change it back. |
 | O-08 | Try to save a GSTIN with a wrong length or a phone number with letters. | A clear message says what is wrong. Nothing is saved. |
 | O-09 | Open each outlet's opening hours. Look, don't change. | Every day has hours, and they match when the restaurant is open. |
+| O-83 | Open Business & Branches → your organisation's subscription. | The plan, what is due and when are shown. If a payment is overdue, a grace banner says until when. **Don't press Pay now** unless the tech lead says payments are in test mode. |
 | O-10 | Open Bank accounts and start to edit one. | You are asked to confirm it's you again (code or password) before you can change bank details. Cancel without saving. |
 
 ## 3. Menu
@@ -74,6 +77,7 @@ Main Outlet has a till; Cloud Outlet has none. Ask the tech lead which way Main 
 | O-37 | Remove `TEST Kiran`'s access. | They are signed out or refused at their next action in the waiter app, and their till PIN stops working. |
 | O-38 | Open Staff & Management → Roster. Add a shift for a waiter tomorrow, 11 am to 4 pm. Try to add an overlapping shift for the same person. | The shift saves and shows in the waiter's app. The overlap is refused or clearly warned. |
 | O-39 | Open Attendance, Leave and Payroll. | Today's clock-ins are listed with the right times. Leave requests are listed. Payroll opens for the owner. |
+| O-82 | Press **Switch role** at the foot of the side menu. Choose Cashier, look around, then switch back. | While switched, the dashboard and POS show only what a cashier may see and do, and a banner says you are working as another role. Switching back restores everything. (Switch role is on the test server but not in the product specification: report anything odd.) |
 
 ## 6. Stock
 
@@ -96,7 +100,7 @@ Main Outlet has a till; Cloud Outlet has none. Ask the tech lead which way Main 
 | Step | Do this | Check |
 |---|---|---|
 | O-51 | Open Node & Devices for **Main Outlet**. | The till shows as online, with when it was last seen. Its counter, printers, kitchen stations and print routes are listed. Any alert (printer down, till offline) is shown in plain words. |
-| O-52 | Open Node & Devices for **Cloud Outlet**. | No till. Its kitchen stations (Main Kitchen, Tandoor, Beverage Bar) are listed, with any cloud printer the tech lead set up. Each says whether a screen or printer for it is connected now. |
+| O-52 | Open Node & Devices for **Cloud Outlet**. | It says the outlet runs on Cloud only, so it has no till. The till, print-route and printer parts are greyed out with a note, and the Conflicts and Alerts tabs can't be opened. There is no option to add a Star cloud printer. Kitchen screens are still listed. |
 | O-53 | Open Integrations, and Payments & Tenders. | Each connection shows whether it is on and working, and whether online payment (UPI QR) is connected. No password, key or token is shown. |
 
 ## 8. The day's business
@@ -126,6 +130,7 @@ Do this section after other testers have sold at both outlets.
 | O-67 | Open the leakage figures: KOT voids, cancelled after KOT, bill voids, credit notes, discounts. | Every void, walk-out, cancelled dish, discount and credit note the testers made is counted, with amounts. |
 | O-68 | Export a report. Open the file. | It downloads and opens in Excel. The numbers match the screen. Dish names with special characters read correctly. |
 | O-69 | Save a report view, leave the page and come back. | The saved view is there and opens with the same filters. |
+| O-84 | Open Analytics → **Ask AI**, and the AI credits page. | If the feature is locked, it says so with a reason (it is off by default). If the tech lead switched it on: ask "Which dish sold most yesterday at Main Outlet?"; the answer matches the reports and the credit balance goes down. The packs are 50 credits for ₹99, 250 for ₹399 and 1,000 for ₹1,299, and never expire. Only the owner can buy; don't complete a purchase. |
 
 ## 10. Settings
 
@@ -151,5 +156,7 @@ Do this section after other testers have sold at both outlets.
 | O-77 | Open the dashboard on your phone. Try home, bills and reports. | You can read and use them without zooming in or scrolling sideways. |
 | O-78 | Open your account's devices. | Your laptop and your phone are listed. You can sign one out from the other. |
 | O-79 | Sign out. Press the browser's Back button. Refresh. | You cannot see any restaurant data until you sign in again. |
+| O-85 | On the sign-in page, use **Forgot password** for your login. | You get a code (on the test server it may be shown under the code box), set a new password, and sign in with it. The old password no longer works. Tell the tech lead you changed it. |
+| O-86 | Sign in on the same browser as a different tester (the manager), then sign out and sign in as yourself again. | Nothing from the other person's session shows at any point: not their outlet, their role's pages or their last search. |
 
 **Done?** Tell your AI: "Finished owner script." Mention any steps you skipped or that were blocked.

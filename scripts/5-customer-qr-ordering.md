@@ -78,7 +78,7 @@ Needs a second customer with their own phone. Start a new visit on table 3 with 
 
 ## 6. Takeaway from a QR
 
-Only if the tech lead gave you a takeaway (counter) QR or link. Otherwise say "G-35 to G-37 not there".
+**Not in this release.** Guest takeaway by QR is switched off on the test server (`KNOWN-LIMITS.md`, "Not in this release"). Skip G-35 to G-37 and tell your AI "G-35 to G-37 skipped: not in this release". Run them only if the tech lead says it has been switched on.
 
 | Step | Do this | Check |
 |---|---|---|
@@ -106,7 +106,7 @@ Use Cloud Outlet's printed QR for table 3. Needs the waiter (script 3, section 9
 | G-44 | Try to order without pairing. Then look for a table PIN option. | You cannot order. There is no PIN: only the waiter's QR (OQ-5). |
 | G-45 | The waiter opens table 3 and shows the pairing QR. Scan it and place 1 Masala Chai. | You are connected. The round waits for the waiter. Nothing reaches a kitchen screen until it is accepted. |
 | G-46 | Ask the waiter to accept it. Then place 1 Filter Coffee and ask the waiter to decline it with a reason. | The first shows as accepted. The second shows as not accepted, with the reason. |
-| G-47 | Ask the kitchen to close the Beverage Bar screen and wait 3 minutes. Place 1 Sweet Lassi. Ask the waiter or cashier to accept it. | Your round stays waiting while the restaurant can't send it to the kitchen. It is never shown as accepted while the station is closed. Once the screen is back and it is accepted, it shows as accepted, once. |
+| G-47 | Ask the kitchen to close the Beverage Bar screen and wait 3 minutes. Place 1 Sweet Lassi. Ask the waiter or cashier to accept it. | It is accepted and your phone shows it as accepted, once. (A closed Kitchen screen no longer stops a round, 15 December 2026.) |
 | G-48 | Turn your phone's Wi-Fi on and connect to Cloud Outlet's Wi-Fi while the tech lead has cut its internet (script 9 scene 9). Try to order. Then switch to mobile data. | On the outlet's Wi-Fi: an offline message, nothing sent. On mobile data: the page works again; an order you place waits for the waiter as usual. |
 | G-49 | Ask for the bill. Look for a way to pay. | No pay button: your server takes payment. After it is paid, you cannot order any more. |
 

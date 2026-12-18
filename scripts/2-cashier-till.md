@@ -23,8 +23,8 @@ Keep the ₹2,000 change float in your box; the system does not know about it.
 |---|---|---|
 | C-01 | Start the till. Look at the lock screen. | It shows the outlet's name, the time and date (Indian time), whether the till is online, and the PIN pad. |
 | C-02 | Type a wrong PIN once. | The dots shake once and it is refused with a clear message. You are not let in. (Don't do this more than twice: five wrong PINs lock you out.) |
-| C-03 | Type your own PIN. You can use the screen, the keyboard or the number pad. | "Welcome back" with your name, then the till opens on **Billing**. |
-| C-04 | Look at the side menu. | You see Billing, Guest orders, Today's bills and Kitchen, and Pay out if your role may record one. If you can change the menu's prices, staff, salaries or settings, report it. |
+| C-03 | Type your own PIN. You can use the screen, the keyboard or the number pad. | "Welcome back" with your name, then the till opens on **Dine in** (the floor). |
+| C-04 | Look at the top bar and the dark bar down the left. | The top bar has **Dine in** (F3), **Takeaway** (F2), **Guest orders** and **Bills**, Pay out if your role may record one, and a jump box. The left bar also reaches Kitchen. If you can change the menu's prices, staff, salaries or settings, report it. |
 | C-05 | Lock the till, then unlock it with your PIN. | It locks at once and opens again for you. |
 | C-06 | Leave the till untouched for 6 minutes. | It locks by itself after about 5 minutes. Nothing you were doing is lost when you unlock. |
 
@@ -32,7 +32,7 @@ Keep the ₹2,000 change float in your box; the system does not know about it.
 
 | Step | Do this | Check |
 |---|---|---|
-| C-07 | Go to Billing → Takeaway. Add **order T1** (1 Chicken Biryani, 1 Sweet Lassi). | Subtotal ₹450.00, a ₹10.00 charge for packaging, GST ₹23.00, **To pay ₹483**. No service charge. |
+| C-07 | Press **Takeaway** (or F2). Add **order T1** (1 Chicken Biryani, 1 Sweet Lassi). | Subtotal ₹450.00, a ₹10.00 charge for packaging, GST ₹23.00, **To pay ₹483**. No service charge. |
 | C-08 | Try to charge without a customer name. | It asks for the name. Nothing is charged. |
 | C-09 | Enter the name `TEST Ravi`, leave the phone empty. Choose Cash. Enter ₹500 as cash given. | "Give back" shows **₹17**. |
 | C-10 | Confirm the payment. | The sale completes. You see a bill number and a pickup token. The ticket reaches the kitchen display (ask the kitchen teammate, or look at Kitchen). Tell your AI the cash line. |
@@ -47,15 +47,15 @@ Keep the ₹2,000 change float in your box; the system does not know about it.
 | C-19 | If the owner has given `TEST Lemon Soda` the short code `TLS` (step O-18), type `TLS`. | That dish is listed first. |
 | C-20 | Look at the Recent strip, if there is one. | It shows dishes that sell often. Tapping one adds it. |
 | C-21 | Add a dish, change its quantity to 3, then remove it. Add a dish with a size (Tandoori Chicken: Half, then Full). | The total updates correctly each time: Half ₹320, Full ₹580. |
-| C-22 | Tap **Charge** twice very quickly on a small takeaway order paid by the UPI QR. | Only one bill and one token are created. Check in Today's bills. |
+| C-22 | Tap **Charge** twice very quickly on a small takeaway order paid by the UPI QR. | Only one bill and one token are created. Check in **Bills** (titled Today's bills). |
 
 ## 3. A table, start to finish
 
 | Step | Do this | Check |
 |---|---|---|
-| C-23 | Go to Billing → Tables. Look at the floor. | Main Hall (tables 1–8) and Rooftop (R1–R4) are shown. Each table shows its real state: free, seated, bill printed, paid or cleaning. A seated table's running total includes GST. |
+| C-23 | Press **Dine in** (or F3). Look at the floor. | Main Hall (tables 1–8) and Rooftop (R1–R4) are shown. Each table shows its real state: free, seated, bill printed, paid or cleaning. A seated table's running total includes GST. |
 | C-24 | Tap free table 4. Enter 2 guests. Seat them. | "Table opened." Table 4 now shows as seated, with 2 guests and how long ago. |
-| C-25 | Add **order A** (1 Butter Chicken, 2 Butter Naan, 1 Jeera Rice). Don't send it yet. | The dishes sit under "New items". Settle is not available yet. |
+| C-25 | Add **order A** (1 Butter Chicken, 2 Butter Naan, 1 Jeera Rice). Don't send it yet. | The dishes sit under "New items". Under the ticket are **Add items**, **Print bill** and **Settle**; Settle is not available yet. Other table actions are in the **Table actions** menu. |
 | C-26 | Send to the kitchen. | The dishes move to "Sent to the kitchen" with a kitchen ticket number. The kitchen display shows them: Butter Chicken and Jeera Rice at Main Kitchen, Butter Naan at Tandoor. |
 | C-27 | Add 1 Gulab Jamun as a second round and send it. | It goes to the same table as a new kitchen ticket. Only the Gulab Jamun is new for the kitchen, not the whole order again. |
 | C-28 | Take the Gulab Jamun off again. **(till runs tables)** remove that one dish. **(Cloud runs tables)** cancel that round. | It asks for a reason. The kitchen is told. The table's total drops by ₹120 plus its GST. |
@@ -80,9 +80,9 @@ Keep the ₹2,000 change float in your box; the system does not know about it.
 
 | Step | Do this | Check |
 |---|---|---|
-| C-40 | Settle order D on table 7 with two methods: ₹2,000 cash, then the rest by the UPI QR. | After the cash, "Still to pay" shows **₹1,107**, and the QR is for ₹1,107. After the QR is paid, the bill is settled once, with one invoice number, and both payments are listed. Tell your AI: *"Cash: Order D, 2000."* |
+| C-40 | Tap **Settle** on order D, table 7, and use the split step inside the Settle dialog to pay with two methods: ₹2,000 cash, then the rest by the UPI QR. | After the cash, "Still to pay" shows **₹1,107**, and the QR is for ₹1,107. After the QR is paid, the bill is settled once, with one invoice number, and both payments are listed. Tell your AI: *"Cash: Order D, 2000."* |
 | C-41 | Seat table 2 with 3 guests. Add **order C** (1 Paneer Butter Masala with Extra butter, 1 Dal Makhani, 4 Tandoori Roti, 2 Fresh Lime Soda). Send it. Make the bill. | **To pay ₹1,086.** The Extra butter adds ₹30. |
-| C-42 | Split the payment equally between 3 guests. | Three shares of **₹362** each. They add up to ₹1,086. |
+| C-42 | Tap **Settle** and split the payment equally between 3 guests in the Settle dialog. | Three shares of **₹362** each. They add up to ₹1,086. |
 | C-43 | Pay the three shares: one in cash, two by the UPI QR. | One bill, three payments. Each QR is for ₹362. The table shows Paid only after the third. Tell your AI: *"Cash: Order C share, 362."* |
 | C-44 | Seat table 6. Add **order B** (3 Garlic Naan, 2 Masala Chai). Send it. Make the bill. | Subtotal ₹375.00, service charge ₹37.50, GST ₹20.64, round off −₹0.14, **To pay ₹433**. |
 | C-45 | Choose Cash and enter ₹400. | It says the cash is less than the bill and shows ₹33 still to pay. It does not settle. |
@@ -95,12 +95,12 @@ Keep the ₹2,000 change float in your box; the system does not know about it.
 | C-47 | Seat table 5, send **order J** (1 Filter Coffee) and make the bill. | **To pay ₹81.** |
 | C-48 | Before paying, use "Add guest" and enter a test phone number and name. | "Guest added." The guest's name shows on the bill. Removing and adding them again works. **(Cloud runs tables)** if "Add guest" is not offered, it is KG-4. |
 | C-49 | Pay it by the UPI QR. | The bill settles. |
-| C-50 | Seat table 1 with 2 guests and send 2 Masala Chai. Then **move the table** to free table 8. | Everything moves to table 8. Table 1 becomes free (or Cleaning). The running total is unchanged. **(Cloud runs tables)** if moving is not offered, say so: KG-2. |
-| C-51 | With table 8 seated, **join** it with free table 7. Then un-join table 7. | Both tables show as seated, as one party with one bill, then table 7 is released. **(Cloud runs tables)** KG-2. |
-| C-52 | Seat table 1 again (mark it clean first if it shows Cleaning) and send 1 Filter Coffee. **Move items**: move 1 Masala Chai from table 8 to table 1. | The chai leaves table 8's total and appears on table 1's. Nothing is lost or doubled. **(Cloud runs tables)** KG-2. |
+| C-50 | Seat table 1 with 2 guests and send 2 Masala Chai. Then **move the table** to free table 8. | Everything moves to table 8. Table 1 becomes free (or Cleaning). The running total is unchanged. Use **Table actions → Move table**. Since 15 December 2026 it works the same in both modes. |
+| C-51 | With table 8 seated, **join** it with free table 7. Then un-join table 7. | Both tables show as seated, as one party with one bill, then table 7 is released (Table actions → Join or unjoin tables, both modes). |
+| C-52 | Seat table 1 again (mark it clean first if it shows Cleaning) and send 1 Filter Coffee. **Move items**: move 1 Masala Chai from table 8 to table 1. | The chai leaves table 8's total and appears on table 1's. Nothing is lost or doubled (Table actions → Move items to another table, both modes). |
 | C-53 | Seat table R2 (Rooftop) with 2 guests. Add **order F** (1 Butter Chicken, 2 Garlic Naan, 2 Mango Lassi). Send. Make the bill. | Rooftop prices are used: Butter Chicken ₹400, Garlic Naan ₹95, Mango Lassi ₹145. **To pay ₹1,016** (not ₹912). |
 | C-54 | Settle tables 1, 8 and R2 by the UPI QR. | All three close. |
-| C-55 | Seat a table, send 2 different dishes, make the bill, then **split by items**: one dish on each bill. | Two bills. Every dish is on exactly one of them. Each bill has its own number and its own service charge, GST and round off. Together the two totals are within ₹1 of what one bill would have been. Pay both by the UPI QR. |
+| C-55 | Seat a table, send 2 different dishes, make the bill, then **Table actions → Split by items**: one dish on each bill. | Two bills. Every dish is on exactly one of them. Each bill has its own number and its own service charge, GST and round off. Together the two totals are within ₹1 of what one bill would have been. Pay both by the UPI QR. |
 
 ## 7. Orders from guests' phones
 

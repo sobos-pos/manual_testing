@@ -20,7 +20,7 @@ The whole team runs one day at Main Outlet together, from opening to closing. It
 | **Guest 1, Guest 2** | Two testers | Their own phones |
 | **Tech lead** | | Says which mode, and cuts and restores the internet in scene 8 |
 
-Each person tells their own AI the step number if something goes wrong. The cashier, the waiter and the manager tell their AI every cash line, with who took it. One person reads the steps aloud.
+Each person tells their own AI the step number if something goes wrong: it checks the problem and gives them the text for a GitHub issue. The cashier, the waiter and the manager tell their AI every cash line, with who took it. One person reads the steps aloud.
 
 Keep a ₹2,000 change float in a box; the system does not know about it.
 
@@ -29,7 +29,7 @@ Keep a ₹2,000 change float in a box; the system does not know about it.
 | Step | Who | Do this | Check |
 |---|---|---|---|
 | D-01 | Waiter, Kitchen | Sign in and clock in. | Both show as on shift, with the right time. |
-| D-02 | Cashier | Unlock the till with your PIN. Put the ₹2,000 float in the box. | Billing opens at once. |
+| D-02 | Cashier | Unlock the till with your PIN. Put the ₹2,000 float in the box. | The till opens on Dine in at once. |
 | D-03 | Kitchen | Open the kitchen display. | Empty and connected. |
 | D-04 | Owner | Open the dashboard: home, Node & Devices and Staff attendance, for Main Outlet. | The till is online. No table is open. Today's sales are zero. The clock-ins are listed. |
 
@@ -46,7 +46,7 @@ Keep a ₹2,000 change float in a box; the system does not know about it.
 
 | Step | Who | Do this | Check |
 |---|---|---|---|
-| D-09 | Waiter | Seat table 7 with 6 guests and join table 8 to it. | **(till runs tables)** Both tables show as one party, on the phone and on the till. **(Cloud runs tables)** Joining is not offered (KG-2): carry on with table 7 alone. |
+| D-09 | Waiter | Seat table 7 with 6 guests and join table 8 to it. | Both tables show as one party, on the phone and on the till, in both modes (joining works where the cloud runs the tables since 15 December 2026). If it is refused **(Cloud runs tables)**, report it and carry on with table 7 alone. |
 | D-10 | Waiter | Send round 1: 1 Paneer Tikka, 1 Chicken 65, 2 Butter Chicken (one Mild with the note "for a child"), 1 Dal Makhani, 6 Butter Naan, 2 Jeera Rice. | Kitchen: Paneer Tikka and the naan at Tandoor, the rest at Main Kitchen, the note visible. |
 | D-11 | Waiter, Manager | Send round 2: 3 Gulab Jamun, and 1 Chicken 65 added by mistake. Then take the extra Chicken 65 off. | **(till runs tables)** The cancel needs a reason and the **manager's PIN** on the phone. Kitchen: round 2 is marked NEW; the cancelled dish is struck through. **(Cloud runs tables)** One dish can't come off a sent round (KG-3): the manager cancels the whole of round 2 with a reason, and the waiter sends 3 Gulab Jamun again. |
 | D-12 | Kitchen, Waiter | Kitchen bumps both rounds. Waiter marks them served. | The waiter is told the food is ready each time. |
@@ -66,7 +66,7 @@ Keep a ₹2,000 change float in a box; the system does not know about it.
 
 ## Scene 5: A party moves upstairs
 
-**(Cloud runs tables)** Moving a table is not offered (KG-2). Look for it once on a seated table, then skip D-21 to D-23 and tell your AI "D-21 to D-23 known, KG-2". Use the **(Cloud runs tables)** column at the end.
+**(Cloud runs tables)** Skip D-21 to D-23 and tell your AI "D-21 to D-23 skipped, Cloud runs tables". The day's figures for that mode were worked out without this scene; use the **(Cloud runs tables)** column at the end. Moving a table works in that mode since 15 December 2026 and is tested in C-50, W-37 and MT-59.
 
 | Step | Who | Do this | Check |
 |---|---|---|---|

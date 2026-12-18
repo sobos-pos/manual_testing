@@ -115,7 +115,7 @@ Cash is an ordinary payment; Day end has a **Cash summary**.
 | ID | Check | Pass when |
 |---|---|---|
 | MT-58 | Rooftop prices: **order F**, at both outlets | ₹1,016, using ₹400, ₹95 and ₹145. The same dishes in the Main Hall: ₹912. |
-| MT-59 | A table moved from Main Hall to Rooftop mid-meal: **order H** (till runs tables only, KG-2) | Rounds sent before the move keep Main Hall prices; rounds after it use Rooftop prices. To pay ₹912. |
+| MT-59 | A table moved from Main Hall to Rooftop mid-meal: **order H**, in both of Main Outlet's modes and at Cloud Outlet (table moves work where the cloud runs the tables since 15 December 2026) | Rounds sent before the move keep Main Hall prices; rounds after it use Rooftop prices. To pay ₹912. |
 | MT-60 | A price changed in the dashboard while a table is open | Dishes already sent keep their price. Dishes added afterwards use the new price. |
 | MT-61 | A very large order: 50 lines, above ₹1,00,000 | Totals are right. Amounts are written the Indian way. Nothing overflows on screen or paper. |
 | MT-62 | Amounts typed as `250`, `1.15`, `1,000`, `10.555`, `-5`, letters | Valid amounts are read correctly to the paisa. Invalid ones are refused clearly. No amount is ever rounded silently. |

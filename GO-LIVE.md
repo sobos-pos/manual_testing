@@ -20,7 +20,7 @@ A pilot outlet with no till needs a build with Cloud Outlet support. `main` of 5
 ## 1. Everything was tested
 
 - [ ] Every step of scripts 1 to 6 and 8 has a result from at least one tester in round R1 or later. No step is "not run". Script 8 and the Cloud Outlet sections of scripts 3, 4 and 5 may be left only if no pilot outlet has no till.
-- [ ] Every item of every `tech/` checklist has a result. Skipped is allowed only for: the "Two tills" items and the guest-payment items if the pilot does not use them; `tech/cloud-outlet.md` if no pilot outlet has no till; the CO cloud-printer items if no Star CloudPRNT printer is used; the **(Cloud runs tables)** items if no till outlet goes live in that mode.
+- [ ] Every item of every `tech/` checklist has a result. Skipped is allowed only for: the "Two tills" items and the guest-payment items if the pilot does not use them; `tech/cloud-outlet.md` if no pilot outlet has no till; the guest takeaway QR items (G-35 to G-37, GS-44 to GS-47) while that feature is switched off; the **(Cloud runs tables)** items if no till outlet goes live in that mode.
 - [ ] If a till outlet goes live with **(Cloud runs tables)**: round R2-C was run (`HOW-IT-WORKS.md`), and `tech/till-and-offline.md` section 3 (XO-01 to XO-20) and `tech/guest-ordering-security.md` GS-30 to GS-33 all have results.
 - [ ] Every **Blocked** step was unblocked and run, or the owner accepts in writing below why it was not.
 - [ ] Every **Not there** step is explained by `KNOWN-LIMITS.md`, or has a bug.
@@ -72,7 +72,7 @@ On the release build:
 
 - [ ] The counter's internet was cut and moved to the backup hotspot during script 9's outage scene (CD-27 to CD-34): POS said "No internet" and promised nothing, the waiter on mobile data carried on, and every bill appeared once.
 - [ ] A payment or order sent the moment the internet dropped produced one result, never two (CO-25, CO-30, PM-07).
-- [ ] A station with no Kitchen screen or cloud printer open refused orders by name, and took them again as soon as a screen came back (CO-02, CO-17, K-40).
+- [ ] A station with no Kitchen screen open still took orders, and every ticket sent meanwhile showed once when a screen came back (CO-02, CO-05, K-40).
 
 **Both**
 
@@ -84,7 +84,7 @@ On the release build:
 - [ ] The cashier has the key to the cash box. The printer no longer opens it.
 - [ ] The waiter app passed on the phone models the pilot outlet's waiters use, at the till outlet (on Wi-Fi) and at the cloud outlet (on mobile data) (DB-10 to DB-14).
 - [ ] The till passed on a PC no faster than the pilot outlet's.
-- [ ] At a pilot outlet with no till: the Kitchen screen passed on the tablets the kitchen will use, with screen sleep off, for a full service (DB-08, DB-09). If a Star CloudPRNT printer is used, CO-14 to CO-17 passed on that model.
+- [ ] At a pilot outlet with no till: the Kitchen screen passed on the tablets the kitchen will use, with screen sleep off, for a full service (DB-08, DB-09).
 - [ ] At a pilot outlet with no till: the outlet has a backup internet connection for the counter and the kitchen tablets (CO-26).
 
 ## 6. The outside services, live
@@ -137,7 +137,7 @@ From `KNOWN-LIMITS.md`. For each: built and retested (write the build), or accep
 - [ ] The roles match the owner's answer to OQ-4: the people who may take card or mark UPI by hand hold that right; no one else does.
 - [ ] The cashier and one waiter have each run a practice sale, a practice cash payment with change, and a practice pay out.
 - [ ] The manager has done one approval, one credit note (or one dashboard refund at a cloud outlet) and one Day end with Take Z report.
-- [ ] At a pilot outlet with no till: the kitchen staff know a closed or sleeping Kitchen screen stops orders for their station.
+- [ ] At a pilot outlet with no till: the kitchen staff know a closed or sleeping Kitchen screen does **not** stop orders, so they must keep one open per station or miss tickets.
 - [ ] Someone on the tech team is reachable during the first week's opening hours.
 
 ## Sign-off

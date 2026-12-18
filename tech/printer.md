@@ -63,3 +63,4 @@ Use the standard orders from [the answer sheet](../TEST-RESTAURANT.md) so the pa
 | PR-38 | Till app restarted with tickets waiting | Waiting tickets print once after the restart, or show a clear option to print. |
 | PR-39 | Internet off | Bills, receipts and kitchen tickets print exactly as when online. |
 | PR-40 | A kitchen ticket not sent to any printer or screen for 2 minutes | The till shows a banner that a kitchen ticket was not sent. |
+| PR-41 | Main Outlet (Local + Cloud): switch off the kitchen printer for one station | POS (on the till and in a browser) warns that the kitchen ticket printer for that station is offline, naming it. The warning clears when it is back. At Cloud Outlet there is no such warning. |

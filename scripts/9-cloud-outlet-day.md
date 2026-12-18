@@ -18,7 +18,7 @@ The whole team runs one day at Cloud Outlet together, from opening to closing. C
 | **Guest 1, Guest 2** | Two testers | Their own phones |
 | **Tech lead** | | Cuts and restores the outlet's internet in scene 9 |
 
-Each person tells their own AI the step number if something goes wrong, and says **"Cloud Outlet"**. The cashier, the waiter and the manager tell their AI every cash line, with who took it. One person reads the steps aloud.
+Each person tells their own AI the step number if something goes wrong, and says **"Cloud Outlet"**: it checks the problem and gives them the text for a GitHub issue. The cashier, the waiter and the manager tell their AI every cash line, with who took it. One person reads the steps aloud.
 
 Keep a ₹2,000 change float in a box; the system does not know about it.
 
@@ -28,8 +28,8 @@ Keep a ₹2,000 change float in a box; the system does not know about it.
 |---|---|---|---|
 | CD-01 | Waiter | Sign in to the waiter app, choose Cloud Outlet, clock in. | "Cloud ordering". No till to find. On shift with the right time. |
 | CD-02 | Kitchen | Open a Kitchen screen for Main Kitchen, one for Tandoor and one for Beverage Bar. | Each names its station, is empty and shows it is connected. |
-| CD-03 | Cashier | Sign in to the dashboard, choose Cloud Outlet, open POS. Put the ₹2,000 float in the box. | POS opens on the floor. No PIN pad, nothing about a till. |
-| CD-04 | Owner | Open the dashboard: home and Node & Devices for Cloud Outlet. | No till is listed. The kitchen screens (and the cloud printer, if one was set up) show as connected. No table is open. Today's sales are zero. |
+| CD-03 | Cashier | Sign in to the dashboard, choose Cloud Outlet, open POS. Put the ₹2,000 float in the box. | POS opens on **Dine in**, the floor. No PIN pad, nothing about a till, no red "Set up a counter" notice. |
+| CD-04 | Owner | Open the dashboard: home and Node & Devices for Cloud Outlet. | Home shows the outlet as **Cloud only**. Node & Devices lists no till: the till, print-route and printer parts are greyed out with a reason, and the Conflicts and Alerts tabs can't be opened. The kitchen screens show as connected. No table is open. Today's sales are zero. |
 
 ## Scene 2: The takeaway rush
 
@@ -45,14 +45,14 @@ Keep a ₹2,000 change float in a box; the system does not know about it.
 |---|---|---|---|
 | CD-08 | Waiter | Open table 4 with 2 guests. Send **order A**. | Each station's screen shows its part once. Butter Naan is on Tandoor. |
 | CD-09 | Kitchen, Waiter | Kitchen marks it ready. | The waiter sees the round as ready. |
-| CD-10 | Cashier | In POS, cut table 4's bill. Settle in cash, ₹800 given. | **To pay ₹785** (Subtotal ₹680, service charge ₹68, GST ₹37.40). Give back ₹15. The table goes to Cleaning. *Cloud Outlet cash: Order A 785, Priya.* |
+| CD-10 | Cashier | In POS, cut table 4's bill. Tap **Settle**, Cash, ₹800 given. When the guests have gone, tap **Guests left**, then **Mark clean & available**. | **To pay ₹785** (Subtotal ₹680, service charge ₹68, GST ₹37.40). Give back ₹15. The table goes Paid → Cleaning → Available. *Cloud Outlet cash: Order A 785, Priya.* |
 
 ## Scene 4: A discount and a card
 
 | Step | Who | Do this | Check |
 |---|---|---|---|
 | CD-11 | Cashier | Seat table 2. Send **order E**. Cut the bill. Apply a discount of ₹142, with a reason. | Before the discount ₹1,640. After: **To pay ₹1,476** (service charge ₹127.80, GST ₹70.30). If ₹1,491, it is OQ-1: write down the figure. |
-| CD-12 | Cashier, Manager | The guest pays by card. The cashier tries Card with a slip number. Then the manager signs in to POS in their own browser and takes it by card with a slip number. | The cashier is refused (OQ-4). The manager's card payment settles. The table goes to Cleaning. |
+| CD-12 | Cashier, Manager | The guest pays by card. The cashier opens Settle. Then the manager signs in to POS in their own browser and takes it by card with the slip number. | For the cashier, Card says **Needs a manager** (OQ-4). The manager can't confirm without the slip number; with it, the payment settles. The table shows Paid. |
 
 ## Scene 5: The Rooftop
 
@@ -72,13 +72,13 @@ Keep a ₹2,000 change float in a box; the system does not know about it.
 | CD-19 | Guest 1, Waiter | Guest 1 asks for the bill. | The waiter gets the request within a few seconds, on table 3. |
 | CD-20 | Waiter, Cashier | The waiter requests the bill in the app. The cashier takes it by the UPI QR in POS. | **Order G: To pay ₹681.** After payment, neither guest can order any more. |
 
-## Scene 7: A kitchen screen goes dark
+## Scene 7: A Kitchen screen goes dark
 
 | Step | Who | Do this | Check |
 |---|---|---|---|
 | CD-21 | Kitchen | Close the **Tandoor** screen. Everyone waits 3 minutes. | — |
-| CD-22 | Cashier | Seat table 7 with 3 guests. Try to send **order C** (it has 4 Tandoori Roti). | Refused, naming the Tandoor station. Nothing appears on any kitchen screen. The order is still on the screen, not lost. |
-| CD-23 | Kitchen, Cashier | The kitchen opens the Tandoor screen again and waits until it has loaded. The cashier sends order C again. | It goes, **once**. Each station gets its part. |
+| CD-22 | Cashier | Seat table 7 with 3 guests. Send **order C** (it has 4 Tandoori Roti). | It is sent: a Cloud only outlet never refuses an order because a Kitchen screen is closed (owner decision, 15 December 2026). Main Kitchen and Beverage Bar show their parts at once. |
+| CD-23 | Kitchen | The kitchen opens the Tandoor screen again and waits until it has loaded. | The 4 Tandoori Roti are on it, **once**. Nothing is missing on any station and nothing is shown twice. |
 | CD-24 | Cashier | Cut the bill. Split it 3 ways. Take one share in cash, the other two by the UPI QR. | Three shares of **₹362**. One bill, three payments. The table frees after the third. *Cloud Outlet cash: Order C share 362, Priya.* |
 
 ## Scene 8: A walk-out, and the milk
@@ -101,7 +101,7 @@ The tech lead cuts the **outlet's** internet; the Wi-Fi stays up. Keep it off fo
 | CD-31 | Waiter | On the outlet's Wi-Fi, try to request table 1's bill. Then switch the phone to mobile data, Wi-Fi off, and try again. Settle it in cash. | On the Wi-Fi: the offline message, nothing sent. On mobile data: **To pay ₹433**. Settled once. *Cloud Outlet cash: Order B 433, Wasim.* |
 | CD-32 | Cashier | Connect the laptop to a phone hotspot. | The cover lifts. Don't sell anything until the internet is back. |
 | CD-33 | Tech lead | Restore the internet. | — |
-| CD-34 | Everyone | Put the laptop and the phone back on the outlet's Wi-Fi. Wait 2 minutes. | The Kitchen screens reconnect by themselves, or after one reload. Order B is in Orders **once**, paid, with Wasim's cash. Nothing from before the cut is missing. |
+| CD-34 | Everyone | Put the laptop and the phone back on the outlet's Wi-Fi. Wait 2 minutes. | The Kitchen screens reconnect by themselves, or after one reload. Order B is in POS → Bills **once**, paid, with Wasim's cash. Nothing from before the cut is missing. |
 
 ## Scene 10: Closing
 

@@ -74,7 +74,7 @@ Cloud Outlet has no till. Each station has its own **Kitchen screen** in the das
 |---|---|---|
 | K-28 | Sign in to the dashboard with the kitchen login. Choose **Cloud Outlet**. Open **Kitchen screen**. | "Choose a station", with Main Kitchen, Tandoor and Beverage Bar in the list. No tickets until a station is chosen. |
 | K-29 | Ask the tech lead to open Kitchen screen as someone whose role has no kitchen display right. | It says the kitchen screen needs the kitchen display permission. No tickets are shown. |
-| K-30 | Choose **Main Kitchen** on screen 1. Open screen 2 for **Tandoor** and screen 3 for **Beverage Bar**. | Each shows "No tickets" and "New tickets for this station appear here". Each stays open: closing a station's only screen stops Cloud Outlet taking orders for it after about 2 minutes. |
+| K-30 | Choose **Main Kitchen** on screen 1. Open screen 2 for **Tandoor** and screen 3 for **Beverage Bar**. | Each shows "No tickets" and "New tickets for this station appear here". Keep each open: a station with no screen open still takes orders, but its cooks see nothing until a screen is opened. |
 | K-31 | Reload screen 1. | It comes back on Main Kitchen without choosing again. |
 | K-32 | Ask the cashier (script 8) to send **order A** on table 4. | Within about 5 seconds: Butter Chicken and Jeera Rice on Main Kitchen, 2 Butter Naan on Tandoor. Each card shows a ticket number, the order number and the minutes. No prices. |
 | K-33 | Read a card. Ask the cashier to sell takeaway **T1**. | The card should say where the food goes (the table, or Takeaway with a name or token). If it shows only the order number, it is **KG-7**: report it once. |
@@ -84,7 +84,7 @@ Cloud Outlet has no till. Each station has its own **Kitchen screen** in the das
 | K-37 | Leave one card untouched for 20 minutes. Check its minutes against a clock. | It turns amber, then red once it is late (15 minutes). The minutes match the real waiting time. |
 | K-38 | Press **Ready** on a card. Then press Ready twice very quickly on another. | "Marking ready…", then the card leaves the screen. The waiter's app shows the round as ready. The second card is marked ready once, with no error. |
 | K-39 | Ask the cashier to send 10 small takeaways one after another. | All 10 appear on the right screens, once each, oldest first. Nothing comes back after a reload. |
-| K-40 | Close the **Tandoor** screen. Wait 3 minutes. Ask the cashier to send 2 Butter Naan. | The cashier is refused, naming Tandoor. Nothing appears on your other screens. Open the Tandoor screen again; after it loads, the cashier's next try goes through once. |
+| K-40 | Close the **Tandoor** screen. Wait 3 minutes. Ask the cashier to send 2 Butter Naan. | The cashier's order goes through (Cloud Outlet never refuses an order because a screen is closed, 15 December 2026). Nothing appears on your other screens. Open the Tandoor screen again: after it loads, the 2 Butter Naan are on it, once. |
 | K-41 | Switch one screen's Wi-Fi off for a minute, then on. | It says clearly that it lost the connection, or stops updating with an error and a Retry. After the Wi-Fi returns it catches up by itself or after Retry. Nothing is lost. |
 | K-42 | Look at each screen from two metres away. | Dishes and quantities can be read from where a cook stands. |
 

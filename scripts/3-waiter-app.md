@@ -77,9 +77,9 @@ Needs the kitchen teammate (script 4) for W-32.
 | W-34 | Try to cancel table 4's whole order. | It also needs a reason and a manager. Don't complete it. |
 | W-35 | Add a kitchen note to a sent dish. | The kitchen sees the note. The bill does not change. |
 | W-36 | Open the Kitchen tab. | You can see the kitchen's tickets but cannot change them. |
-| W-37 | Open table 1 with 2 guests and send 2 Masala Chai. From table options, move the table to free table 8. | The order and total move to table 8. Table 1 is released. **(Cloud runs tables)** If moving is not offered, it is KG-2. |
-| W-38 | Join free table 7 to table 8, then un-join it. | Both show as one party while joined. Table 7 is released after. **(Cloud runs tables)** KG-2. |
-| W-39 | Open table 2 and send 1 Filter Coffee. Move 1 Masala Chai from table 8 to table 2. | The chai leaves table 8's total and appears on table 2's. Nothing is lost or doubled. **(Cloud runs tables)** KG-2. |
+| W-37 | Open table 1 with 2 guests and send 2 Masala Chai. From table options, move the table to free table 8. | The order and total move to table 8. Table 1 is released. The same in both of Main Outlet's modes (since 15 December 2026). |
+| W-38 | Join free table 7 to table 8, then un-join it. | Both show as one party while joined. Table 7 is released after. The same in both of Main Outlet's modes (since 15 December 2026). |
+| W-39 | Open table 2 and send 1 Filter Coffee. Move 1 Masala Chai from table 8 to table 2. | The chai leaves table 8's total and appears on table 2's. Nothing is lost or doubled. The same in both modes. |
 
 ## 6. The bill and the payment
 
@@ -126,12 +126,12 @@ Cloud Outlet has no till. The tech lead must have given you access to it. Needs 
 |---|---|---|
 | W-60 | Sign out. Sign in again with your phone and code, and choose **Cloud Outlet**. Don't connect to any till. Clock in. | The app shows "Cloud ordering". It works on mobile data alone. It never asks for a till. |
 | W-61 | On Floor, open a free table with 2 guests. | The table is occupied, with its real name, section and you as its waiter. A pairing QR and code appear, with an expiry time in Indian time. |
-| W-62 | Look for move table, join tables and move items on that table. | Not offered, or refused with a plain message (KG-2). |
+| W-62 | Look for move table, join tables and move items on that table. | Offered, and they work as at Main Outlet (W-37 to W-39), since 15 December 2026. If one is missing or refused, report it. |
 | W-63 | Have the customer scan the QR and pair. Refresh the code, then rotate it. | The new QR works. The rotated-out QR no longer lets a new phone join. |
 | W-64 | Add a dish with a required choice and a kitchen note. Save the round, then send it to the kitchen. | It appears **once** on the right Kitchen screen. The table's rounds show its order number and status. |
 | W-65 | The customer places a round from their phone. Open the review list. Accept it. Have them order again and reject it with a reason. | The accepted round fires one ticket. The rejected one never reaches the kitchen. |
 | W-66 | If a second waiter is free, ask them to sign in at Cloud Outlet and look at your table's guest rounds. | They cannot accept or reject your table's rounds. |
-| W-67 | Ask the kitchen to close every Kitchen screen for the dish's station and wait 3 minutes. Try to send a new round. | Refused, naming the station. Your round stays as a draft; nothing says it was sent. The kitchen reopens the screen; after it loads, send again: one round, one ticket. |
+| W-67 | Ask the kitchen to close every Kitchen screen for the dish's station and wait 3 minutes. Send a new round. | It is sent: at Cloud Outlet a closed Kitchen screen no longer stops a round (15 December 2026). When the kitchen reopens the screen, the ticket is there once. |
 | W-68 | Open the ticket status for a round. Ask the kitchen to press Ready on it. | The status changes to ready in the app. |
 | W-69 | Request the table's bill. Leave the screen and come back. | Only accepted rounds are on it, with the same figures as the answer sheet. The bill is still there when you come back; you don't request it twice. |
 | W-70 | Settle in cash. | The bill shows as settled, with an invoice number. The floor updates. |

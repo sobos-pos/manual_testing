@@ -20,6 +20,7 @@ Record which way Main Outlet runs (till runs tables, or Cloud runs tables) with 
 | TL-10 | Restart the PC | The till starts by itself and returns to the lock screen. Open tables and unpaid bills are still there. |
 | TL-11 | Waiter phones find the till | "Find till" finds it within a few seconds with no address typed. After the till's IP address changes, the phones reconnect by themselves or after one tap. |
 | TL-12 | Look for an X report or a Z report on the till | None is there (removed 5 Dec). Pay out records an expense paid in cash. |
+| TL-13 | Run the till setup wizard and choose a **Cloud only** outlet (Cloud Outlet) | The wizard says the outlet runs on Cloud only and can't have a till. Nothing is paired. |
 
 ## 2. Internet down (till runs tables)
 
@@ -66,9 +67,9 @@ Main Outlet must have been switched over on the server first (`../SETUP.md` sect
 | XO-15 | A guest paired before the cut orders after the handback, without pairing again | It works. During the outage the guest was told ordering is not available. |
 | XO-16 | Complete LAN loss: switch the Wi-Fi access point off (phone mobile data off) | The phone says neither the cloud nor the till can be reached, keeps unsent work as a draft and promises nothing. No order appears anywhere. |
 | XO-17 | A ticket that reaches the till more than 15 minutes after the cloud sent it (only if you can cause it, e.g. till off while the cloud still counted it reachable) | It is not printed and not on the board. The kitchen display lists it under "reached this till late"; **Print now** or **Already handled**, each with a reason, by someone allowed to reprint. A void from the POS removes it. |
-| XO-18 | The till switched off, internet up, no Kitchen screen open | An order for a station with no reachable printer or screen is refused after about 90 seconds, naming the station (decision 15). With a Kitchen screen open for that station in the dashboard, it goes through. |
+| XO-18 | Main Outlet (Cloud runs tables): the till switched off, internet up | Within about 20 seconds new orders are refused with "ordering unavailable" (`kitchen_delivery_uncertain`, or the tables have moved), never taken and lost. Opening a Kitchen screen in the dashboard does **not** let them through any more: since 15 December 2026 the cloud asks the till at a Local + Cloud outlet, and only a Cloud only outlet ignores the kitchen. |
 | XO-19 | A manager-only action (discount above ₹500, void) while the cloud runs the tables | No PIN pop-up. "While Cloud runs this outlet's tables, a manager signs in and does it" (KG-3). |
-| XO-20 | Move, join, move items, merge bills, Add guest, % discount, walk-out, remove one dish from a sent round | Each is refused or not offered (KG-2, KG-3, KG-4). Record the message for each. |
+| XO-20 | Merge bills, Add guest, % discount, walk-out, remove one dish from a sent round; then move, join and move items | The first five are refused or not offered (KG-2, KG-3, KG-4): record the message for each. Move, join and move items work (since 15 December 2026). |
 
 ## 4. Alerts on the till
 
@@ -79,6 +80,7 @@ Main Outlet must have been switched over on the server first (`../SETUP.md` sect
 | AL-03 | Internet off for over 30 seconds | The till shows it is offline. Dashboard → Node & Devices → Alerts shows the till as offline once another device can see it. |
 | AL-04 | Each alert while the internet is down | The banners still work. They do not depend on the cloud. |
 | AL-05 | The same problem lasting 10 minutes | One banner, not a new one every few seconds. |
+| AL-06 | Printer off at Main Outlet (Local + Cloud) during opening hours, for longer than the outlet's "Wait before alerting" setting | The till reports the printer's state with its heartbeat. Managers get one alert after the wait, not before. Outside opening hours, and at a Cloud only outlet, no alert. A till itself still counts as offline after 90 seconds. |
 
 ## 5. Time and dates
 
