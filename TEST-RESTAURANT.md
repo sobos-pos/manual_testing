@@ -10,9 +10,9 @@ The restaurant has two outlets. They sell the same dishes at the same prices, so
 
 | | Main Outlet | Cloud Outlet |
 |---|---|---|
-| What it is | An outlet **with a till**: a PC at the counter running the till app, with printers and a kitchen display | An outlet **with no till**. Everything runs on the cloud through a browser |
+| What it is | **Local + Cloud**: a PC at the counter running the till app, with printers and a kitchen display | **Cloud only**: no till. Everything runs on the cloud through a browser |
 | The counter | The till ("Front Counter"). Its POS screen opens when you unlock it with your PIN | POS in the dashboard, in a browser on a laptop or tablet |
-| The kitchen | The till's kitchen display and the kitchen printers | **Kitchen screen** in the dashboard, one browser or tablet per station. A cloud printer if the tech lead set one up |
+| The kitchen | The till's kitchen display and the kitchen printers | **Kitchen screen** in the dashboard, one browser or tablet per station. Bills print from the browser |
 | The waiter app | Talks to the till over the restaurant's Wi-Fi | Talks to the cloud. No till to find; works on mobile data too |
 | Guests' phones | Order through the cloud | Order through the cloud |
 | When the restaurant's internet goes down | The till and the waiter app keep selling on the restaurant's Wi-Fi. Guests can't order from their phones | **Nothing can be ordered or paid** on a device that has lost the internet. The screen says so. The owner's backup is a phone hotspot |
@@ -151,7 +151,7 @@ These totals are the same at Main Outlet and at Cloud Outlet. The till and the c
 - **Order D split three ways:** ₹1,035.67 + ₹1,035.67 + ₹1,035.66. The three parts must add up to exactly ₹3,107.
 - **Order E's discount:** 10% and a flat ₹142 give the same bill. Where the cloud runs the tables (Cloud Outlet, and Main Outlet **(Cloud runs tables)**), a discount can only be entered as an amount: use ₹142.
 - **Order F** in the Main Hall would be ₹912. If the Rooftop bill shows ₹912, the Rooftop prices are not being used.
-- **Order H:** the first round keeps Main Hall prices (₹360, ₹70). Only the lassis ordered after the move cost the Rooftop price (₹145 each). It needs a table move, which only Main Outlet **(till runs tables)** offers today (`KNOWN-LIMITS.md` KG-2).
+- **Order H:** the first round keeps Main Hall prices (₹360, ₹70). Only the lassis ordered after the move cost the Rooftop price (₹145 each). It needs a table move, which works in both of Main Outlet's modes and at Cloud Outlet since 15 December.
 
 ### Takeaway orders
 
@@ -168,7 +168,7 @@ These totals are the same at Main Outlet and at Cloud Outlet. The till and the c
 
 | Rule | Value |
 |---|---|
-| The till locks itself after | 5 minutes without a tap. POS in an ordinary browser signs you out after the same time |
+| The till locks itself after | 5 minutes without a tap. POS in a browser never locks or signs you out for being idle |
 | Wrong PINs before a person is locked out | 5 |
 | A discount, or a void, above this needs a manager | ₹500. At the till: the manager types their PIN in a pop-up. Where the cloud runs the tables: a manager signs in and does it |
 | Card payments and UPI marked paid by hand | Need the right to mark payments by hand (the manager has it; cashiers and waiters do not) **and** a slip number. They show as "unconfirmed" in the day end |
@@ -177,7 +177,7 @@ These totals are the same at Main Outlet and at Cloud Outlet. The till and the c
 | A UPI QR on the till or the POS lasts | 5 minutes |
 | A ticket on the till's kitchen display turns "Aging" at, and "Late" at | 15 minutes, 20 minutes |
 | A ticket on the Cloud Outlet's Kitchen screen turns late at | 15 minutes |
-| Cloud Outlet stops taking orders for a station | About 2 minutes after its last kitchen screen or printer for that station goes away |
+| Cloud Outlet stops taking orders for a station | Never for kitchen reasons (since 15 December). A ticket for a station with no screen open shows once a screen opens |
 | Main Outlet **(Cloud runs tables)**: the till takes over after the internet drops | Not sooner than about 25 seconds, usually within 40 seconds |
 | Main Outlet **(Cloud runs tables)**: the till hands back after the internet returns | At least 60 seconds of steady internet, and only once everything is sent |
 | A table shows "Cleaning" for | 5 minutes after the guests leave |
@@ -191,7 +191,7 @@ Both outlets take **Cash**, **Card** and **UPI**. Pay only the way the tech lead
 - **Cash:** play money. Cash is just a way to pay: nobody opens or closes anything for it. Keep a ₹2,000 change float in a box, but the system does not know about it. At the end of the day a manager may enter one cash count.
 - **UPI by QR:** the till or the POS shows a test QR for the exact amount. The payment confirms itself. Anyone who can take payment can use it.
 - **Card:** the bank's card machine is separate. On the screen you only record that the card was approved, with the **slip number**. Because no provider confirms it, it counts as "marked by hand": only someone with that right (the manager) can record it, and it shows as unconfirmed.
-- **UPI marked paid by hand** ("Guest paid by UPI · mark paid"): the same rule as card. Manager, with a slip number.
+- **UPI marked paid by hand:** the same rule as card. Manager, with the slip or UTR number. In the Settle dialog, card and hand-marked UPI say **Needs a manager** for anyone without the right.
 
 The waiter app shows no UPI QR. A waiter takes cash, or calls the manager for card.
 

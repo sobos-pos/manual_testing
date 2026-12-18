@@ -22,7 +22,7 @@ Non-tech testers use the till's and POS's screens in their own scripts. **The pr
 | [sync-and-reconciliation.md](sync-and-reconciliation.md) | SY | The till and the cloud holding the same records |
 | [money-and-tax.md](money-and-tax.md) | MT | Till and cloud pricing, rounding, GST, charges, discounts, splits, hand-marked payments, credit notes, bill numbers, cash and day end |
 | [kitchen-screen.md](kitchen-screen.md) | KD | The till's kitchen display and its paper fallback |
-| [cloud-outlet.md](cloud-outlet.md) | CO | Cloud Outlet: kitchen destinations, Kitchen screen, cloud printer, POS, waiter app in cloud mode, day end |
+| [cloud-outlet.md](cloud-outlet.md) | CO | Cloud Outlet: kitchen readiness, Kitchen screen and Chef view, browser print and PDF, POS and table actions, waiter app in cloud mode, day end |
 | [guest-ordering-security.md](guest-ordering-security.md) | GS | Pairing codes, table PINs, who can order on which table, the hand-over between till and cloud, website ordering, guest payment |
 | [payments-and-messages.md](payments-and-messages.md) | PM | Razorpay QR and refunds, OTP, email and other messages, photos |
 | [roles-and-security.md](roles-and-security.md) | RS | Who can see and do what, sign-in, data isolation |
@@ -55,6 +55,8 @@ Who prices and writes a table bill depends on the outlet and the mode:
 | Till, Billing screens | The till's own log (This device → logs) and its local server. Where the till made the bill, a wrong total is the till, not the backend. |
 | Waiter app | At Main Outlet **(till runs tables)** it talks to the till: check the till's log first. At Cloud Outlet, and **(Cloud runs tables)** while the internet is up, it talks to the cloud: check the backend. |
 | Till and dashboard disagree | Sync. Start with `sync-and-reconciliation.md` and Node & Devices → Conflicts. |
-| A Cloud Outlet order refused, naming a station | `cloud-outlet.md` section 1. Is a Kitchen screen for that station open, awake and online? |
+| A Cloud Outlet order refused for kitchen reasons | A bug since 15 December: a Cloud only outlet never refuses for that (`cloud-outlet.md` section 1). At Main Outlet **(Cloud runs tables)** a refusal means the till's kitchen check is stale: is the till on and online? |
+| A ticket never shows on a Kitchen screen | Is a screen for that station open, awake and online? The ticket should show once one opens (`cloud-outlet.md` section 1). |
+| A feature shows a lock | Not in this release or switched off for the organisation: the console's Features page (`platform-console.md` PC-21). Hidden instead of locked is a bug. |
 | A change refused with "switching between Cloud and the till" | `till-and-offline.md` section 3. Normal for about half a minute after the internet drops or a minute after it returns. |
 | Paper wrong, screen right | Printer or print template. |

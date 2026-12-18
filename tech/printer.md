@@ -1,6 +1,6 @@
 # Printer checklist
 
-**Setup:** Main Outlet's till PC, at least one receipt printer (80 mm, plus 58 mm if supported) on USB and on the network if both are supported, a kitchen printer on a separate route if you have one, and a cash box with a printer-driven kick if you have one. Write down the printer models, the connection type and each printer's IP address in the round record (`../SETUP.md`). Cloud Outlet's cloud printer (Star CloudPRNT) is in `cloud-outlet.md`.
+**Setup:** Main Outlet's till PC, at least one receipt printer (80 mm, plus 58 mm if supported) on USB and on the network if both are supported, a kitchen printer on a separate route if you have one, and a cash box with a printer-driven kick if you have one. Write down the printer models, the connection type and each printer's IP address in the round record (`../SETUP.md`). Cloud Outlet prints bills from the browser (`cloud-outlet.md` CO-35); the Star cloud printer is hidden at Cloud only outlets.
 
 Use the standard orders from [the answer sheet](../TEST-RESTAURANT.md) so the paper can be checked against known figures. Record which way Main Outlet runs; where the cloud runs the tables, the cloud sends the tickets and bills and the till prints them.
 

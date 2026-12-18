@@ -15,11 +15,11 @@ First write down what is going live. The rest of the page depends on it.
 | Release build: dashboard, POS and guest app branch and commit | |
 | Release build: till app and waiter app versions | |
 
-A pilot outlet with no till needs a build with Cloud Outlet support. `main` of 5 December 2026 has none (`SETUP.md` section 1).
+Every build since 9 December 2026 supports outlets with no till. Write which features are switched on for the pilot organisation in the console's Features page; anything locked there is not going live.
 
 ## 1. Everything was tested
 
-- [ ] Every step of scripts 1 to 6 and 8 has a result from at least one tester in round R1 or later. No step is "not run". Script 8 and the Cloud Outlet sections of scripts 3, 4 and 5 may be left only if no pilot outlet has no till.
+- [ ] Every step of scripts 1 to 6, 8 and 10 to 15 has a result from at least one tester in round R1 or later. Steps for a feature that stays off for the pilot (script 13 without bookings, say) may be Skipped with that reason. No step is "not run". Script 8 and the Cloud Outlet sections of scripts 3, 4 and 5 may be left only if no pilot outlet has no till.
 - [ ] Every item of every `tech/` checklist has a result. Skipped is allowed only for: the "Two tills" items and the guest-payment items if the pilot does not use them; `tech/cloud-outlet.md` if no pilot outlet has no till; the guest takeaway QR items (G-35 to G-37, GS-44 to GS-47) while that feature is switched off; the **(Cloud runs tables)** items if no till outlet goes live in that mode.
 - [ ] If a till outlet goes live with **(Cloud runs tables)**: round R2-C was run (`HOW-IT-WORKS.md`), and `tech/till-and-offline.md` section 3 (XO-01 to XO-20) and `tech/guest-ordering-security.md` GS-30 to GS-33 all have results.
 - [ ] Every **Blocked** step was unblocked and run, or the owner accepts in writing below why it was not.
@@ -115,6 +115,8 @@ From `KNOWN-LIMITS.md`. Each needs the owner's answer before going live. OQ-3 is
 | OQ-6 | Can the day stay open while a table is still eating at day end? | | |
 | OQ-7 | Are digital receipts alone acceptable under GST at an outlet with no receipt printer? (CA to confirm) | | |
 | OQ-8 | Which mode each till outlet goes live in: till runs tables, or Cloud runs tables | | |
+| OQ-9 | Which off-by-default features the pilot uses (bookings, waitlist, pre-orders, guest payment, Ask AI) | | |
+| OQ-10 | Which locked features, if any, must be ready for the pilot | | |
 
 ## 8. Known gaps are answered
 
@@ -123,7 +125,7 @@ From `KNOWN-LIMITS.md`. For each: built and retested (write the build), or accep
 | ID | Gap | Built in, or accepted with this workaround | Decided by, date |
 |---|---|---|---|
 | KG-1 | No credit note for a bill the cloud made (refund from the dashboard instead) | | |
-| KG-2 | Where the cloud runs the tables: no move, join, move dishes or merge bills | | |
+| KG-2 | Where the cloud runs the tables: no merging of bills (moving, joining and moving dishes work since 15 December) | | |
 | KG-3 | Where the cloud runs the tables: amount-only discounts, no walk-out, no single-dish cancel from a sent round, manager signs in instead of a PIN pop-up | | |
 | KG-4 | "Add guest" only on the till's POS | | |
 | KG-5 | The till does not enforce decision 14 (manager's right and slip for card or hand-marked UPI) | | |

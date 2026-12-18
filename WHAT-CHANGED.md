@@ -1,16 +1,12 @@
 # What changed since the first kit
 
-For the manager and the tech lead. The first kit was written on 14 November 2026. Kit version 2 (8 December 2026) covers every product change made in the backend (`backend_api`) and the web, till and waiter apps (`sobos-frontend`) from 15 November to 7 December 2026. Commit IDs are short hashes in those two repositories.
+For the manager and the tech lead. The first kit was written on 14 November 2026. Kit version 3 (18 December 2026) adds section 6. Kit version 2 (8 December 2026) covers every product change made in the backend (`backend_api`) and the web, till and waiter apps (`sobos-frontend`) from 15 November to 7 December 2026. Commit IDs are short hashes in those two repositories.
 
 ## Which build has what
 
-As of 8 December 2026. A step that needs something the build lacks is **Blocked**, not Fail.
+As of 18 December 2026 the kit tests the **`test` branch** (backend `f12cfdd`, frontend `a0f371ba`, 17 December), which the test server runs. Everything in sections 1 to 6 is on it. Sections 3 and 4 were built on branches and merged into `main` on 9 December (backend `c7180e6`, frontend `fe4fbc73`); since 13 December the branches are `dev`, `test` and `prod`.
 
-| Build | Backend | Web, till, waiter app | Adds |
-|---|---|---|---|
-| `main` | `7c6a6a1` (5 Dec) | `6a6b14b` (5 Dec) | Sections 1 and 2 below |
-| `claude/later-wave` | `836db4d` (6 Dec) | `24d69f2` (6 Dec) | Section 3: outlets with no till |
-| `codex/cloud-first-execution` | `d77e402` (7 Dec) | `f0f6d58` (7 Dec) | Section 3, plus section 4: Cloud runs a till outlet's tables. Not merged to `main`; nothing switched on by default |
+Kit version 2 (8 December) was written when `main`, `claude/later-wave` and `codex/cloud-first-execution` differed; that table is in this file's history.
 
 ## 1. On `main`: 15 to 25 November
 
@@ -50,9 +46,9 @@ The owner's decisions of 1 December 2026 (recorded in final_prd, be `03769ee`) s
 | 5 Dec | Dashboard floor simplified | fe `76ecb3c` | O-24 to O-30 |
 | 5 Dec | Owner's invoice number format from FY 2027-28 recorded (built only on the branches, section 3) | be `7c6a6a1` | MT-49 |
 
-## 3. On `claude/later-wave` and `codex/cloud-first-execution` only: outlets with no till, 5 and 6 December
+## 3. Outlets with no till, 5 and 6 December (merged 9 December)
 
-An outlet with no active paired till is a **cloud outlet** (the kit's Cloud Outlet). Everything here is missing on `main`.
+In version 2 an outlet with no active paired till counted as a **cloud outlet** (the kit's Cloud Outlet). Since 12 December the mode is stored on the outlet (section 6).
 
 | Date | Change | Commits | What it changed in the kit |
 |---|---|---|---|
@@ -70,7 +66,7 @@ An outlet with no active paired till is a **cloud outlet** (the kit's Cloud Outl
 | 6 Dec | Node & Devices: Add kitchen station and Add print route open empty | fe `f89d209` | O-52, CO-14 |
 | 6 Dec | final_prd: the waiter app stays on the till at a till outlet; wording when the till is off | be `5d6046b` | M-30, OF-17, DB-13 |
 
-## 4. On `codex/cloud-first-execution` only: Cloud runs a till outlet's tables, 7 December
+## 4. Cloud runs a till outlet's tables, 7 December (merged 9 December)
 
 | Date | Change | Commits | What it changed in the kit |
 |---|---|---|---|
@@ -78,13 +74,48 @@ An outlet with no active paired till is a **cloud outlet** (the kit's Cloud Outl
 
 This is switched on only by a shell step on a fresh outlet that has never traded (`SETUP.md` section 1). It is not certified for production, and the revocation of a guest's pairing during an outage is the known risk to check first (XO-14).
 
-## 5. Not yet on `main`: the code behind cash shifts is deleted, 13 December
+## 5. The code behind cash shifts is deleted, 13 December
 
 | Date | Change | Commits | What it changed in the kit |
 |---|---|---|---|
-| 13 Dec | Cash shifts are deleted from the Cloud, the till, the browser POS and the waiter app, with their settings, permissions and the server switch. The printer no longer opens the cash box | not committed yet | PR-16 and RS-20 removed; GO-LIVE asks for the cash box key; steps that checked the old screens were gone are reworded, with the same numbers |
+| 13 Dec | Cash shifts are deleted from the Cloud, the till, the browser POS and the waiter app, with their settings, permissions and the server switch. The printer no longer opens the cash box | be `52d42ee`, fe `5c84670a` | PR-16 and RS-20 removed; GO-LIVE asks for the cash box key; steps that checked the old screens were gone are reworded, with the same numbers |
+
+## 6. 9 to 17 December
+
+| Date | Change | Commits | What it changed in the kit |
+|---|---|---|---|
+| 9 Dec | Waiter app: one set of screens at till and Cloud outlets | fe `8e69872b` | Script 3 wording |
+| 9 Dec | POS design A in the till and the browser: a dark bar on the left; Dine in (F3), Takeaway (F2), Guest orders and **Bills** (was Orders) in the top bar; a jump box | fe `61c9202c` | C-03, C-04, C-07, C-22, C-23, P-01, P-02, D-02, CD-03; "Orders" → "Bills" |
+| 12 Dec | Outlet operating mode stored and chosen at onboarding; only the platform operator changes it, with a reason; a Cloud only outlet can't register a till (`outlet_cloud_only`); outlets added from the dashboard start Cloud only. Labels "Cloud only" and "Local + Cloud" from 15 Dec | be `b32c617`, `1fecd05`; fe `1d35a435` | `SETUP.md` sections 1 and 3, PC-10, PC-27, TL-13, RA-26, O-80; outlet tables in README and TEST-RESTAURANT |
+| 12 Dec | Platform console: forgot password; edit and delete tenants, brands and outlets; outlet search and till counts; test-server codes shown under the code box in every app; dashboard subscription panel with Pay now and a grace banner | be `11b1070`, `5939972`; fe `1053e104`, `c20f3192`, `bd718a42` | PC-03, PC-14, PC-25, PC-26, O-83, O-85 |
+| 13 Dec | POS in a browser has no idle lock | be `10b2cd7`; fe `81526d92` | P-05, S-44; KNOWN-LIMITS "Removed" |
+| 13 Dec | Switch role (on test; not in the product specification) | fe `e61e1207`, `b5498ae9` | O-82 |
+| 14 Dec | Product renamed SoBoss → SOBOS (the test server kept some old names on 16 Dec) | be `64ce1de`, `a3993c1`; fe `407ec581` | README, KNOWN-LIMITS |
+| 13–15 Dec | AI credit packs (50 for ₹99, 250 for ₹399, 1,000 for ₹1,299; never expire; the payment link lasts 24 hours); Ask AI in Analytics | be `74dd92f`; fe `bdb6159d` | O-84, PC-28, PC-38 |
+| 14–15 Dec | Feature switches: the console's Features page, for the whole platform or one organisation. A switched-off feature shows a lock and a reason, never hidden. Unfinished features are locked on the test server | be `e97a1d0`; fe `152563a6` | PC-21, O-81, KNOWN-LIMITS "Not in this release", every "not in this release" note in scripts 5, 10–15 and GS |
+| 15 Dec | A Cloud only outlet never refuses an order for kitchen reasons (decision 15 now applies only where a till runs) | be `71a01ef` | P-14 to P-16, P-37, P-38, P-44, CD-21 to CD-23, W-67, K-30, K-40, G-47, CO-01 to CO-07 (CO-06 removed), CO-13, CO-26, XO-18, GO-LIVE |
+| 15 Dec | POS notices by mode; a kitchen printer warning per station at Local + Cloud | fe `bea7e268` | PR-41 |
+| 15 Dec | Node & Devices at Cloud only outlets: till, print-route and printer parts greyed out, Conflicts and Alerts tabs off, the Star cloud printer hidden; the printer grid gains Use and Till state | fe `cfb7149f` | O-52, CD-04, CO-14 to CO-18 removed |
+| 15 Dec | The till setup wizard says "Cloud only" for such an outlet | fe `599f3b5b` | TL-13 |
+| 15 Dec | The till reports printer state; managers alerted after "Wait before alerting", only in opening hours, only at Local + Cloud | be `cb9b18f`; fe `599f3b5b` | AL-06 |
+| 15 Dec | Dashboard home: mode card, health line, six-step checklist; kitchen-only users land on the Kitchen screen | fe `8be2278a` | O-80, CO-37 |
+| 15 Dec | Chef view remembers the station, layout and sound | fe `b50db5cd` | CO-37 |
+| 15–16 Dec | Bill print from the browser (HTML) and PDF share; PDF for settled bills only; VOID and unpaid headings; a separate share setting | be `66d60b3`, `e7bba03`; fe `ffc4de4f` | P-50, CO-35, RA-42 |
+| 15 Dec | Table actions across both executors: move, join or unjoin, move items where the cloud runs the tables | be `08944f8`; fe `f13d1031` | C-50 to C-52, W-37 to W-39, W-62, P-34, D-09, script 7 scene 5, MT-59, XO-20, CO-21, CO-36; KG-2 narrowed to merging bills |
+| 16 Dec | Dashboard fixes: usable stock and re-order levels, suppliers per outlet, impossible booking slots refused and rescheduling, payroll review, staff scope, report margin; sign-in clears the previous user's data; the dashboard bill drawer asks for the slip number | be and fe, 16 Dec | Scripts 11 to 14, O-86 |
+| 17 Dec | One Settle dialog everywhere (split is a step inside it); the slip number is required, from Cloud's `hand_marked_tenders`, and methods show "Needs a manager"; POS dialogs for discount, waive, void, walk-out, remove dish, kitchen note, split by items and cancel order; a Table actions menu; ticket buttons Add items, Print bill, Settle; at Cloud only outlets, **Guests left** and **Mark clean & available** | be `f12cfdd`; fe `a0f371ba` | C-25, C-40, C-42, C-55, P-10 to P-12, P-22, P-49, CD-10, CD-12, CO-22, CO-23, S-37, S-38. The till's own settle does not yet enforce decision 14 (KG-5) |
 
 ## What changed in the kit itself
+
+**Version 3 (18 December 2026).** No step ID was renumbered or reused.
+
+- **Bugs are GitHub issues** in this repo, opened by the tester with the bug form; the AI checks the problem and writes the text. Progress and the cash sheet stay in `bugs/<name>/`. `TRIAGE.md` holds label rules, saved searches and step progress.
+- **Two documents added:** `MANUAL-TEST-STRATEGY.md`, now the plan (groups, priorities, hours, people, open points) pointing at step IDs, and `FEATURE-CHECKLIST.md`, refreshed to 17 December.
+- **New scripts 10 to 15** from the strategy's to-do lists: menu (MN), stock and purchasing (IN), staff and payroll (SF), bookings and guests (BG), reports and setup (RA), settings (S-01 to S-46).
+- **New steps** in existing files: P-49, P-50, O-80 to O-86, PC-25 to PC-38, TL-13, AL-06, PR-41, CO-35 to CO-37, SY-29, SY-30, PM-29 to PM-33, EC-34 to EC-36, RS-50 to RS-52. **Removed:** CO-06, CO-14 to CO-18.
+- **Rewritten for section 6:** the kitchen-refusal steps, table moves, POS names, the Settle dialog, locked features, `SETUP.md` (the `test` branch, stored outlet mode, feature switches, labels), `KNOWN-LIMITS.md` (locked and off-by-default lists, KG-2 narrowed, OQ-9 and OQ-10), `GO-LIVE.md`.
+
+**Version 2 (8 December 2026).**
 
 - **Every step was renumbered.** No result had been recorded against version 1 (`bugs/` held only the example), so nothing pointed at the old IDs. From now on step IDs are never renumbered or reused.
 - **Two outlets.** `TEST-RESTAURANT.md` describes Main Outlet (with the till) and Cloud Outlet (no till), the same menu and prices at both, and the same answer sheet.
@@ -96,5 +127,8 @@ This is switched on only by a shell step on a fresh outlet that has never traded
 
 ## Not done in the product, worth knowing before testing
 
+- The till's own settle does not check decision 14 (KG-5).
+- The console's feature list still describes joined tables in the browser POS as till-only; they work since 15 December.
+- On 17 December the on-screen sign-in codes were reported as not showing on the test server. If so, the tech lead reads codes from the server's shell (`SETUP.md`).
 - There is no seed for Cloud Outlet. The tech lead builds it by hand (`SETUP.md` section 3).
 - The developers' own manual tests for the later wave (W01 to W13 in `sobos-frontend`) are marked NOT RUN in that repository. This kit is the first run.
