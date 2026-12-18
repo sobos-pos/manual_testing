@@ -34,7 +34,7 @@ No waiter is needed yet. Anyone can look.
 | G-10 | Tap "Ready to order". | You are asked to scan your server's code, or told that your server has been told. It never places an order by itself. |
 | G-11 | The waiter shows their pairing code (W-21). Scan it from the app's own scanner. | You are connected to table 3. The screen names your server. |
 | G-12 | **(till runs tables)** If your camera does not work, type the table PIN the waiter reads out. Type a wrong PIN once first. **(Cloud runs tables)** Look for a PIN option. | **(till runs tables)** The wrong PIN is refused clearly and tells you how many tries are left. The right one connects you. (Don't try more than twice: five wrong PINs lock the table's PIN.) **(Cloud runs tables)** No PIN is offered; only the waiter's QR works (OQ-5). |
-| G-13 | If asked for your phone number, enter it and the code you receive. Enter a wrong code once. | The code arrives within about a minute. The wrong code is refused. |
+| G-13 | If asked for your phone number, enter it, then the code shown under the code box ("Test code: …"). Enter a wrong code once. | The code shows at once on the test server; no SMS arrives. The wrong code is refused. |
 
 ## 3. Order, round after round
 

@@ -129,6 +129,6 @@ This is switched on only by a shell step on a fresh outlet that has never traded
 
 - The till's own settle does not check decision 14 (KG-5).
 - The console's feature list still describes joined tables in the browser POS as till-only; they work since 15 December.
-- On 17 December the on-screen sign-in codes were reported as not showing on the test server. If so, the tech lead reads codes from the server's shell (`SETUP.md`).
+- Sign-in codes show on screen on the test server since its settings were corrected on 18 December (they were missing on 17 December). It still sends no SMS, so staff invites by phone can't arrive there (`KNOWN-LIMITS.md`).
 - There is no seed for Cloud Outlet. The tech lead builds it by hand (`SETUP.md` section 3).
 - The developers' own manual tests for the later wave (W01 to W13 in `sobos-frontend`) are marked NOT RUN in that repository. This kit is the first run.

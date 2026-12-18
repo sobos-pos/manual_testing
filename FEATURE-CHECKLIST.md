@@ -12,7 +12,7 @@ SOBOS is a restaurant management platform for single outlets and chains in India
 ## Major features
 
 ### Account and access
-- [ ] **Phone or email sign-in** `[All Staff]` — Sign in with a one-time code sent to your phone, or with email and password. On the test server the code is shown under the code box.
+- [ ] **Phone or email sign-in** `[All Staff]` — Sign in with a one-time code sent to your phone, or with email and password. On the test server no SMS is sent: the code shows under the code box.
 - [ ] **Forgot password** `[All Staff]` `[Platform Admin]` — Reset your own password from the sign-in page of the dashboard or the console.
 - [ ] **Extra verification for sensitive actions** `[Owner]` `[Manager]` — A fresh one-time code is required before exporting or erasing guest data, changing roles, bank details or payment keys.
 - [ ] **Session management** `[All Staff]` — See every device you're signed in on and log out of one or all of them. Signing in clears the previous user's data from the browser.
@@ -115,7 +115,7 @@ SOBOS is a restaurant management platform for single outlets and chains in India
 - [ ] **Birthday offers, referrals, gift cards, store credit and khata** — **Locked.**
 - [ ] **Loyalty points** — Not built.
 - [ ] **Guest feedback form, settings and insights** — **Locked.**
-- [ ] **SMS and WhatsApp messages to guests, campaigns** — **Locked.** Sign-in codes still arrive.
+- [ ] **SMS and WhatsApp messages to guests, campaigns** — **Locked.** Sign-in codes are not affected.
 
 ### Inventory and stock
 - [ ] **Stock overview** `[Kitchen]` `[Manager]` — Stock, usage, wastage, actual against expected, low or out-of-stock items.

@@ -14,7 +14,7 @@ Three files tell you what the right behaviour is. Read them when the tester star
 
 - Never open, click, browse or test the SOBOS app, and never call its APIs or run scripts against it. The tester does all testing by hand.
 - Never open a browser for the tester or submit the issue form yourself. The tester submits it, with the screenshot.
-- Never write passwords, OTPs, PINs, tokens, keys, or a real person's full phone number or email into any file or issue text. If a screenshot shows one (sign-in codes can show on screen on the test server), ask the tester to crop or retake it before they attach it.
+- Never write passwords, OTPs, PINs, tokens, keys, or a real person's full phone number or email into any file or issue text. If a screenshot shows one (sign-in codes show on screen on the test server), ask the tester to crop or retake it before they attach it.
 - Never edit anything outside `bugs/<tester-name>/`. The exceptions are `TRIAGE.md`'s progress table, and `SETUP.md`'s round record, and only when the tech lead asks (see the last sections).
 - Never edit `scripts/`, `tech/`, `TEST-RESTAURANT.md`, `KNOWN-LIMITS.md`, `WHAT-CHANGED.md`, `AGENTS.md`, `README.md`, `HOW-IT-WORKS.md`, `COVERAGE.md`, `GO-LIVE.md`, `MANUAL-TEST-STRATEGY.md`, `FEATURE-CHECKLIST.md` or `.github/`. If the tester thinks a step is wrong, help them open the "A step in the kit is wrong" issue.
 - Never commit anything from `bugs/<name>/inbox/`. It is ignored by git on purpose: screenshots go into the issue, not into the repo.

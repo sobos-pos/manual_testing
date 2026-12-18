@@ -96,7 +96,7 @@ These cannot be proved on test data. Do each once, for real, before the first gu
 - [ ] That ₹1 refunded: from a credit note at the till outlet; from Dashboard → the bill → Refund at a cloud outlet (KG-1). The refund arrived.
 - [ ] A staff sign-in code arrived by SMS on a real number, from the approved sender.
 - [ ] The WhatsApp fallback delivered a code when SMS was switched off (if WhatsApp is set up).
-- [ ] A platform operator sign-in code arrived by email (PC-01, PM-23). The production server holds no fallback code (`SOBOSS_OTP_SERVER_FALLBACK` unset; PC-03).
+- [ ] A platform operator sign-in code arrived by email (PC-01, PM-23). The production server never shows a code on screen: `SOBOS_OTP_SERVER_FALLBACK` is unset, and so is its old name `SOBOSS_OTP_SERVER_FALLBACK`, which the server still reads (PC-03).
 - [ ] A dish photo uploaded in production shows on the guest menu.
 - [ ] If the restaurant's own website takes orders: the embedded menu orders end to end on the live website, on a phone (G-50 to G-53).
 - [ ] The production restaurant has no demo staff, demo dishes or test bills, and its first bill number starts where the owner expects. Each outlet has its own invoice code.

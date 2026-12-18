@@ -7,10 +7,10 @@
 
 | ID | Check | Pass when |
 |---|---|---|
-| PC-01 | Sign in: a wrong one-time code, then the right one | The code arrives by email where the platform has email set up, otherwise by SMS or WhatsApp, the same code on every channel. The screen says where it went, with the address masked. The wrong code is refused. There is no way in without the code. |
-| PC-25 | **Forgot password** on the console's sign-in | A code is sent (or shown, on the test server); a new password can be set and works; the old one stops working. The page never says whether an email has an account. |
+| PC-01 | Sign in: a wrong one-time code, then the right one | On the test server the code shows on screen (PC-03). Elsewhere it arrives by email where the platform has email set up, otherwise by SMS or WhatsApp, the same code on every channel. The screen says where it went, with the address masked. The wrong code is refused. There is no way in without the code. |
+| PC-25 | **Forgot password** on the console's sign-in | A code is sent (shown under the code box on the test server); a new password can be set and works; the old one stops working. The page never says whether an email has an account. |
 | PC-02 | An operator with no phone number | Can sign in with the code by email. |
-| PC-03 | On the test server, the code in every app (console, dashboard, waiter app) | The code is shown under the code box (since 12 December 2026). If it is not, the tech lead reads it from the server's shell for ten minutes. On a production server it is never shown. |
+| PC-03 | On the test server, the code in every app: console, dashboard (sign-in and the fresh code for sensitive actions), waiter app, guest pages, booking page, the till's setup | "Test code: …" shows under the code box and is never typed in for you; no SMS or email is sent. A code missing in one app is a bug there; missing in all of them is the server's setting (`../SETUP.md` section 1). On a production server it is never shown. |
 | PC-04 | Leave the console idle | A countdown warns you, then signs you out. |
 | PC-05 | A restaurant owner's login on the console; the console's address from a network that is not allowed | Both refused. |
 | PC-29 | Sign out, press Back; stay signed in for 8 hours | The console doesn't reopen after Back. A session ends after 8 hours. |

@@ -2,7 +2,7 @@
 
 **You are:** Rohan (owner) and Meera (manager), running the team. Some steps are done as Priya (cashier), Wasim or Arjun (waiters) or Farhan (kitchen): sign in as that tester's login when a step says so.
 **You need:** the dashboard on a laptop with the owner and manager logins (sent privately), a phone with the waiter app, the test phone numbers and email addresses the tech lead gave you for new staff, and [the test restaurant page](../TEST-RESTAURANT.md).
-**Teammates:** one person to accept invites on their phone (SF-01 to SF-04). The waiters' shifts in section 3 can be on the testers' own phones.
+**Teammates:** one person to accept invites on their phone (SF-01 to SF-04). The test server sends no SMS, so an invite to a phone number never arrives: ask the tech lead whether invites by email work, and if not, record SF-01 to SF-05 as **Blocked** (`KNOWN-LIMITS.md`). The waiters' shifts in section 3 can be on the testers' own phones.
 **Time:** about 4 hours. Run it after script 1 (section 5).
 
 Do each step in order. **Check** says what should happen. If it doesn't, take a screenshot and tell your AI the step number: it checks the problem and gives you the text for a GitHub issue. If an option isn't on your screen, say "SF-xx not there". If you can't do a step, say "SF-xx blocked". If a page shows a lock with a reason, say "SF-xx known: locked".

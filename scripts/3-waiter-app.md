@@ -17,7 +17,7 @@ Do each step in order. **Check** says what should happen. If it doesn't, take a 
 
 | Step | Do this | Check |
 |---|---|---|
-| W-01 | Open the app. Enter your phone number and ask for a code. | The code arrives by SMS (or WhatsApp) within about a minute. The message on screen does not say whether the number is staff or not. |
+| W-01 | Open the app. Enter your phone number and ask for a code. | On the test server the code shows under the code box ("Test code: …") and no SMS arrives. On a server with SMS set up it arrives within about a minute and is never shown. The message on screen does not say whether the number is staff or not. |
 | W-02 | Enter a wrong code once, then the right one. | The wrong code is refused clearly. The right one signs you in. |
 | W-03 | Choose Main Outlet, if asked. | You see only this restaurant's outlets. |
 | W-04 | **(till runs tables)** Connect to the till: Profile → Settings → Find till. **(Cloud runs tables)** Just wait on the home screen. | **(till runs tables)** The till is found by itself within a few seconds. It shows Connected and names the main computer. **(Cloud runs tables)** The app works through the cloud and finds the till by itself in the background. Either way you type no address. |

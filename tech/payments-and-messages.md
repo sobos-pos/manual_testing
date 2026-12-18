@@ -37,6 +37,8 @@ Run each at Main Outlet's till **and** in Cloud Outlet's POS.
 
 ## 3. One-time codes and other messages
 
+The test server has no SMS, WhatsApp or code email set up, so it shows codes on screen (`platform-console.md` PC-03). There, test the rules with the code on screen: works once, expires, five wrong tries, too many requests. The arrival part of PM-16, PM-18 to PM-20 and PM-23 is **Blocked** on it; prove it on a server with the real providers (`../GO-LIVE.md` section 6). Once a real provider is set up, codes stop showing.
+
 | ID | Check | Pass when |
 |---|---|---|
 | PM-16 | Staff sign-in code | Arrives by SMS within a minute. Works once. Expires after about 5 minutes. Five wrong tries cancel it. |

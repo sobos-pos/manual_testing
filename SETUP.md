@@ -14,6 +14,8 @@ Test on the **test server**. It is built from the `test` branch of both product 
 
 `dev` is ahead of `test` and changes daily: never test on it. `prod` is the live server: never test on it either.
 
+**Sign-in codes.** The test server has no SMS, so it shows every one-time code under the code box ("Test code: …"). The server's settings were corrected for this on 18 December. It needs `SOBOS_OTP_SERVER_FALLBACK` on and the SMS, WhatsApp and code-email values left empty: any value there, even a placeholder, hides the code. After changing them, recreate the containers; a restart doesn't read them again. The waiter app must be a build from 12 December 2026 or later, or it can't show the code. Keep the test server's address private and never put real customers' details on it.
+
 **Outlet mode.** Every outlet stores its mode: **Local + Cloud** (a till may be paired) or **Cloud only** (it never has a till). It is chosen when the outlet is made, and only the platform operator can change it, in the console, with a reason. The test server may still show the old labels in places.
 
 **Feature switches.** The test server locks features that are not finished: they show with a lock and a reason, never hidden. Check the console's Features page for the test organisation before each round: the kit expects the defaults (`KNOWN-LIMITS.md`, "Not in this release"). Switch a feature on only when a step says so (AI credits in `tech/platform-console.md`, guest payment in `tech/guest-ordering-security.md` section 6), and switch it back off after.

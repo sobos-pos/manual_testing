@@ -12,7 +12,7 @@ body:
         Before you send it:
         - Search the [open and closed issues](https://github.com/sobos-pos/manual_testing/issues?q=is%3Aissue) for the same problem. If it is there, add a comment with your round, step, outlet and screenshot instead of opening a new issue.
         - Check [known limits](https://github.com/sobos-pos/manual_testing/blob/main/KNOWN-LIMITS.md). Things that are removed, not in this release or meant to be that way are not bugs.
-        - **Never** put a password, one-time code, PIN, key, token or a real person's full phone number or email in the issue or a screenshot. Crop it out first. (On the test server, sign-in codes may show on screen: crop them out.)
+        - **Never** put a password, one-time code, PIN, key, token or a real person's full phone number or email in the issue or a screenshot. Crop it out first. (On the test server, sign-in codes show on screen: crop them out.)
   - type: input
     id: round
     attributes:

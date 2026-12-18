@@ -68,7 +68,7 @@ Main Outlet has a till; Cloud Outlet has none. Ask the tech lead which way Main 
 
 | Step | Do this | Check |
 |---|---|---|
-| O-31 | Open Staff & Access. Invite a new staff member `TEST Kiran` as a Waiter, using the test phone number the tech lead gave you. | The invite shows as pending. The person gets an SMS with a link. |
+| O-31 | Open Staff & Access. Invite a new staff member `TEST Kiran` as a Waiter, using the test phone number the tech lead gave you. | The invite shows as pending. With SMS set up, the person gets a link by SMS. The test server has no SMS, so the link doesn't arrive (`KNOWN-LIMITS.md`). |
 | O-32 | Ask that person to open the link, give their name, then sign in to the waiter app with their phone and a code. | They get in as a waiter at Main Outlet, and see nothing an owner sees. The invite no longer shows as pending. |
 | O-33 | Ask them to open the same invite link again. | It no longer works. |
 | O-34 | Set a till PIN for `TEST Kiran`. Try a PIN that another person already uses. | The PIN saves and works on the till within a minute or two. A PIN already in use is refused. |
@@ -156,7 +156,7 @@ Do this section after other testers have sold at both outlets.
 | O-77 | Open the dashboard on your phone. Try home, bills and reports. | You can read and use them without zooming in or scrolling sideways. |
 | O-78 | Open your account's devices. | Your laptop and your phone are listed. You can sign one out from the other. |
 | O-79 | Sign out. Press the browser's Back button. Refresh. | You cannot see any restaurant data until you sign in again. |
-| O-85 | On the sign-in page, use **Forgot password** for your login. | You get a code (on the test server it may be shown under the code box), set a new password, and sign in with it. The old password no longer works. Tell the tech lead you changed it. |
+| O-85 | On the sign-in page, use **Forgot password** for your login. | You get a code (on the test server it shows under the code box), set a new password, and sign in with it. The old password no longer works. Tell the tech lead you changed it. |
 | O-86 | Sign in on the same browser as a different tester (the manager), then sign out and sign in as yourself again. | Nothing from the other person's session shows at any point: not their outlet, their role's pages or their last search. |
 
 **Done?** Tell your AI: "Finished owner script." Mention any steps you skipped or that were blocked.

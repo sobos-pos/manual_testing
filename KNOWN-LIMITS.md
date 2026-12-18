@@ -33,7 +33,7 @@ These existed when the kit was first written and were taken out on purpose.
 | Gift cards, store credit, khata (pay later), referrals; gift-card opening balances | Dashboard; the Settle dialog; imports. A credit note refunds to cash or back to UPI only |
 | Guest takeaway by QR (pay first) | The counter's takeaway QR. Counter takeaway in POS is unaffected |
 | The guest feedback form, its settings and insights | Dashboard → Customers & Engagement → Feedback |
-| SMS and WhatsApp messages to guests, campaigns | Booking confirmations and reminders, "your takeaway is ready". Sign-in codes still arrive |
+| SMS and WhatsApp messages to guests, campaigns | Booking confirmations and reminders, "your takeaway is ready". Sign-in codes are not affected |
 | Holding menu changes for approval | Menu & Recipe |
 | Batches, best-before dates, the expiring-stock list and automatic write-off | Inventory |
 | Shift swaps; the shared tip pool | Staff & Management; the tip setting |
@@ -81,7 +81,8 @@ These existed when the kit was first written and were taken out on purpose.
 | Bill numbers jump between the till and the cloud | Each has its own block of numbers. A number must **never repeat**; that would be a bug |
 | The till locks after 5 minutes, but POS in a browser never does | Each person unlocks the till with their own PIN, so every sale has a name on it. POS in a browser is signed in like the dashboard (owner, 13 December) |
 | A feature shows a lock and a reason | It is not in this release, or switched off for this organisation ("Not in this release" above) |
-| On the test server, the sign-in code is printed under the code box | Test servers only, so testers need no real SMS. If it is not shown, ask the tech lead for the code. On the live server it is never shown |
+| On the test server, the sign-in code shows under the code box ("Test code: …", "shown because SMS is not set up on this server") and no SMS arrives | Test servers only: type the code you see. It shows in every app: dashboard, console, waiter app, guest pages, booking page and the till's setup. If no code shows, report it. On the live server it is never shown |
+| On the test server, a staff invite sent to a phone number never arrives | An invite's link goes out by SMS, which is not set up there, and it is not shown on screen. Record the steps that need the link (O-32, O-33, O-36, SF-01 to SF-05) as **Blocked**, unless the tech lead says invites by email are set up: then invite by email |
 | The console's Features page lists "Refunds, joined tables and merged bills in the browser POS" as partly built | Joining tables does work there since 15 December. Refunds and merged bills don't (KG-1, KG-2) |
 | Switch role is in the dashboard but not in the product specification | It is on the test server for owners and managers to try other roles. Report anything odd, but not its existence |
 | A guest's phone order does not reach the kitchen at once | The table's waiter accepts it first. If nobody accepts within 90 seconds, the table shows "Order waiting" |
