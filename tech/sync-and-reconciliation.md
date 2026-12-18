@@ -35,6 +35,8 @@ Run it **after every testing day**, and again after each outage in `till-and-off
 | SY-16 | Add a `TEST` table and a `TEST` cancel reason | Both appear on the till and the waiter app. |
 | SY-17 | Change a setting the till uses (e.g. "Lock the till after") | The till follows. Change it back. |
 | SY-18 | Set a new till PIN for a `TEST` staff member | The new PIN works on the till; the old one does not. |
+| SY-29 | Change a `TEST` dish's price three times in quick succession in the dashboard | The till ends on the last price. Every bill uses the price in force when it was made. |
+| SY-30 | Main Outlet **(till runs tables)**: cut the till's internet, change a `TEST` dish's price in the dashboard, sell it on the till, then reconnect | Bills made offline keep the old price. Within a minute or two of reconnecting the till shows the new price. Restarting the till app after a menu change brings back the latest menu, not an old one. |
 
 ## Nothing is lost or doubled
 

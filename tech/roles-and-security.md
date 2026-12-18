@@ -74,6 +74,9 @@ Sign in as each role and try each action, on the till, in the waiter app, in POS
 |---|---|---|
 | RS-45 | Sensitive actions: discount, void, walk-out, credit note, refund, waiver, price change, role change, staff removal, a card or UPI marked by hand, a pay out, closing the day, a carried-table review | Each is in the audit trail with what, when, who did it and who approved it. |
 | RS-46 | The audit trail itself | No entry can be edited or deleted by anyone, including the owner. |
+| RS-52 | Ask the backend team to run the audit trail's tamper check on a day's entries, then on a test copy with one row changed; and the monthly archive on test data older than 24 months | The check passes, then fails on the changed copy. Archived entries can still be found; none are deleted. |
 | RS-47 | Page addresses, error messages and exported files | No phone number, email or token in an address. No technical stack trace or internal name in a message shown to a user. Every error shows a short reference code. |
+| RS-51 | Open a report export's download link in a private window while signed out; ask the backend team to age the export past 30 days | Refused while signed out: only a signed-in person with the right opens it. After 30 days the file is gone and the entry says it expired. |
 | RS-48 | Customer data: export all customers, and erase one customer | Owner only. Erasing removes the person's name and phone everywhere but leaves their bills intact and unnamed. |
+| RS-50 | After erasing a `TEST` customer (`scripts/13-bookings-and-guests.md` BG-42): fetch the erasure proof; double-click Erase on another `TEST` customer | The proof shows the erasure was done, who and when, without the phone number. A double click erases once. |
 | RS-49 | A staff member with no customer access (a waiter) | Never sees a guest's full phone number. |

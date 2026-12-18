@@ -13,6 +13,7 @@
 | PC-03 | On the test server, the code in every app (console, dashboard, waiter app) | The code is shown under the code box (since 12 December 2026). If it is not, the tech lead reads it from the server's shell for ten minutes. On a production server it is never shown. |
 | PC-04 | Leave the console idle | A countdown warns you, then signs you out. |
 | PC-05 | A restaurant owner's login on the console; the console's address from a network that is not allowed | Both refused. |
+| PC-29 | Sign out, press Back; stay signed in for 8 hours | The console doesn't reopen after Back. A session ends after 8 hours. |
 
 ## Bringing a restaurant on
 
@@ -36,9 +37,16 @@
 | PC-27 | Change a `TEST` outlet's mode, first without a reason, then with one | Refused without a reason. With it, the change is saved and recorded with your name. Note what happens to a Local + Cloud outlet that still has an active till. |
 | PC-15 | Suspend `TEST Spice Garden` | Its dashboard sign-in shows a clear "suspended" message. Note what its till does: record it. Other tenants are unaffected. |
 | PC-16 | Reinstate it | Everything works again, with its data intact. |
+| PC-30 | Suspend without a reason; deactivate a `TEST` tenant with a reason; try moves that are not allowed (trial or active straight to a state the lifecycle forbids) | Suspending needs a reason. Deactivation works; only the platform can reactivate. Forbidden moves are refused. Every move is in the tenant's history. |
 | PC-17 | Record a subscription payment, and look at what is due | The balance and the next due date update. |
+| PC-31 | Open a tenant's subscription invoices; record a part payment, then the rest | Each invoice shows number, period, amount and due date, and the owner sees the same in their dashboard. The part payment lowers the balance and the invoice stays due; the rest clears it, moves the due date on, and reactivates a tenant that was suspended for not paying. |
+| PC-32 | Leave a `TEST` invoice unpaid past its due date and advance the clock (backend team); run the reminder job twice in one day | Reminders go to the billing contact on days 1, 3 and 6 of the 7-day grace, once each. After 7 days the tenant is suspended by itself; 30 days later it is deactivated. Each is in the reminder history. |
+| PC-33 | End a `TEST` trial | The first invoice is due on or after the trial end, never before. |
+| PC-34 | Upgrade a `TEST` tenant's plan mid-month, then downgrade it | The upgrade is charged pro rata at once. The downgrade starts at the next renewal. |
 | PC-18 | Start support access to a tenant, with a reason | A reason is required. Access is time-limited. The tenant's own audit trail shows that SOBOS support looked, who and when. |
+| PC-35 | Support access: without a fresh code; then revoke one session early and let another run out | A fresh code (within the last 10 minutes) is required and the owner is notified. Revoked, access stops at once; otherwise after 2 hours. |
 | PC-19 | Request a data export for a tenant | It completes, and is available only to the people allowed. |
+| PC-36 | Offboarding export for a `TEST` tenant | It completes with download links that expire, the owner is told, and it holds guests, menu, suppliers and financials but no sign-in codes or keys. A signed-out person, or one without the right, can't open the links. |
 
 ## Platform-wide settings
 
@@ -49,4 +57,6 @@
 | PC-28 | AI controls: the AI feature for a tenant, its credit balance and packs | The AI feature is off by default. Switched on, the tenant's Ask AI works and spends credits; purchases show with their status. Switch it back off. |
 | PC-22 | Tax presets, role templates, settings templates: view, create a `TEST` one, edit | Saved. A tenant created afterwards starts with them. Existing tenants do not change. |
 | PC-23 | Platform config and fleet health | Current, readable information: which tills are online, their versions, when each was last seen. No secrets shown. |
+| PC-37 | Switch off Main Outlet's till and watch fleet health | After the freshness time the till shows offline and one alert is raised, not many. Outdated till versions are flagged. |
+| PC-38 | Use up a `TEST` tenant's AI limit | The next AI request is refused with a clear message, and usage matches what was used. |
 | PC-24 | Everything you changed | Recorded with your name and the time. |

@@ -9,6 +9,7 @@ Try each on the till, the waiter app, POS in a browser (both outlets), the dashb
 | EC-01 | Double-tap every "save", "send", "pay", "settle", "charge", "accept", "ready" and "close" button | Only one action happens. One order, one bill, one payment, one expense, one ticket marked ready. |
 | EC-02 | Refresh, or kill the app, in the middle of every multi-step flow (order, pay, split, credit note, invite, onboarding, import) | No duplicates and no half-saved records. The user can continue or restart cleanly. |
 | EC-03 | A slow network (browser developer tools → "Slow 3G"; a weak Wi-Fi spot for the phones) | Loading states show. Write buttons wait. There is no way to submit twice. A request with an unknown result shows "checking" and resolves to one outcome. |
+| EC-36 | Block the dashboard's live connection (websocket) in the browser's developer tools with the home page open | It falls back to refreshing about every 10 seconds and shows the same figures. |
 | EC-04 | Browser Back after saving or paying | No re-submission. The page shows the current state. |
 | EC-05 | Session expiry while a form is half-filled | The user is told. The input is not lost silently. |
 | EC-06 | **(Cloud runs tables)** Start a table change, and cut the internet just before pressing the button | Refused with the "switching" message, or done once by whichever side held the outlet. Never done twice, never done by both. |
@@ -24,6 +25,7 @@ Try each on the till, the waiter app, POS in a browser (both outlets), the dashb
 | EC-11 | The owner marks a dish sold out, or changes its price, while a waiter and a guest have it in a cart | Sold out: neither can send it; both are told. Price: the new price shows clearly before the order is sent. |
 | EC-12 | **(till runs tables)** A waiter moves a table while the cashier is making its bill | One of them wins cleanly. The bill is never left pointing at an empty table. |
 | EC-13 | Two guests on one table place orders at the same moment | Both rounds reach the waiter, once each. |
+| EC-35 | Two people book the last seats of one slot at the same moment, from two devices (needs bookings on, `scripts/13-bookings-and-guests.md`) | Exactly one booking is made. The other is told the slot is full. |
 | EC-14 | Two Kitchen screens on the same station at Cloud Outlet; both press Ready on one card at once | Marked ready once. Both screens agree. |
 
 ## Odd input
@@ -54,6 +56,7 @@ Try each on the till, the waiter app, POS in a browser (both outlets), the dashb
 |---|---|---|
 | EC-27 | Import a menu sheet into a `TEST` outlet: new dishes, and dishes whose names already exist | The preview shows new ones as new and existing ones as updates. After confirming, there are no duplicates. A sheet with a bad row says which row and why, and imports nothing half-way. |
 | EC-28 | Import customers and opening stock | Counts in the preview match the sheet. Phone numbers are stored one way. |
+| EC-34 | Import a menu file with wrong column names, an empty file, and broken JSON | A clear message each time. Nothing is saved. |
 | EC-29 | Export bills and a report for a month, with dish names containing commas, quotes and Hindi | The file opens correctly in Excel. Numbers match the screen. |
 | EC-30 | Export a very large date range | It completes, or says clearly that it will be ready later. It never hangs the page. |
 

@@ -75,9 +75,15 @@ At Main Outlet, some steps are marked **(till runs tables)** or **(Cloud runs ta
 | [7: A full day at Main Outlet](scripts/7-full-day.md) | The whole team together | Everything at Main Outlet | 3 hours |
 | [8: The counter at Cloud Outlet](scripts/8-cloud-outlet-counter.md) | The cashier (and the manager) at Cloud Outlet | POS in a browser | 2.5 hours |
 | [9: A full day at Cloud Outlet](scripts/9-cloud-outlet-day.md) | The whole team together | Everything at Cloud Outlet | 2.5 hours |
+| [10: Menu](scripts/10-menu.md) | The manager, building and changing the menu | Dashboard, till, POS, a phone | 5 hours |
+| [11: Stock and purchasing](scripts/11-stock-and-purchasing.md) | The manager keeping stock, with the owner for approvals | Dashboard | 5 hours |
+| [12: Staff and payroll](scripts/12-staff-and-payroll.md) | The owner and manager running the team | Dashboard, waiter app | 4 hours |
+| [13: Bookings and guests](scripts/13-bookings-and-guests.md) | The manager taking bookings and keeping the guest list | Dashboard, the booking page, the till | 6 hours, over two days |
+| [14: Reports and setup](scripts/14-reports-and-setup.md) | The owner checking reports and setting up an outlet | Dashboard, a spreadsheet | 6 hours |
+| [15: Settings](scripts/15-settings.md) | The manager changing one setting at a time | Dashboard, till, POS, a phone | 8 hours, over several days |
 | [Tech checklists](tech/README.md) | Tech team | Printer, offline, takeover, money, Cloud Outlet, security | — |
 
-Scripts 3, 4, 5 and 8 need a teammate for some steps; each step says so. Run scripts 7 and 9 last, after everyone has finished their own. [The test plan](MANUAL-TEST-STRATEGY.md) says who runs which script, in what order, and how long a round takes.
+Scripts 3, 4, 5 and 8 need a teammate for some steps; each step says so. Run scripts 7 and 9 last, after everyone has finished their own. Scripts 10 to 15 are the back office: run them after script 1. [The test plan](MANUAL-TEST-STRATEGY.md) says who runs which script, in what order, and how long a round takes.
 
 ## What counts as a bug
 

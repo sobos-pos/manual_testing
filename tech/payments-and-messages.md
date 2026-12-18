@@ -19,7 +19,11 @@ Run each at Main Outlet's till **and** in Cloud Outlet's POS.
 | PM-07 | In POS, lose the connection the moment the QR shows paid, then reconnect | POS checks and shows the payment once. It never offers to charge again before checking. One payment in Orders. |
 | PM-08 | "Guest paid by UPI · mark paid" as a cashier, then as the manager with a slip number | At Cloud Outlet the cashier is refused; the manager's settles and shows as unconfirmed (decision 14). On the till the cashier gets through: **KG-5**. The bill records who marked it either way. |
 | PM-09 | Internet off at Main Outlet, or Razorpay not bound | No QR is offered on the till. Cash still works. The till never fails at the moment of payment. |
+| PM-30 | Block Razorpay's payment notification from reaching the server (ask the backend team), then pay a QR | Within a few minutes the server asks Razorpay itself and marks the bill paid, once. |
 | PM-10 | Dashboard → Integrations and Payments & Tenders | Whether Razorpay is connected, and in test or live mode. No key or secret is ever shown, in the page or in its network responses. |
+| PM-31 | As the owner, connect the outlet's Razorpay test keys; enter a wrong key once | Saved keys show only masked, in the page, its network responses and the audit trail. The wrong key is refused or flagged and never goes live. The other outlet is unaffected. A manager can't open or change Integrations. |
+| PM-32 | Rotate the Razorpay key | The new key works at once. The old one keeps working for 24 hours, then is revoked by itself. |
+| PM-33 | Disable Razorpay for the outlet, then enable it | Disabled: no UPI QR is offered, cash still works, the till doesn't fail. Enabled: the QR returns. |
 
 ## 2. Refunds
 
@@ -53,3 +57,4 @@ Run each at Main Outlet's till **and** in Cloud Outlet's POS.
 | PM-26 | Upload a dish photo (JPG and PNG, small and 5 MB) | It saves and shows in the dashboard, on the guest menu, on the till and in POS within a minute or two. A file that is too large or not an image is refused clearly. |
 | PM-27 | The photo's address, opened in a private window | It loads for the guest menu. A private file (an export, an import sheet) cannot be opened by anyone who is not signed in with the right role. |
 | PM-28 | Replace and remove a photo | The old photo is no longer shown anywhere. |
+| PM-29 | Upload a dish photo over 15 MB | Refused with a size message. No half-saved record. |

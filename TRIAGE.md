@@ -61,6 +61,12 @@ Steps counted from each file (kit version 3, 18 December 2026); results are the 
 | 7 Full day at Main Outlet (D) | 56 | 0 | 0 | 0 | 0 | 0 | 0 | 56 |
 | 8 Counter at Cloud Outlet (P) | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 48 |
 | 9 Full day at Cloud Outlet (CD) | 41 | 0 | 0 | 0 | 0 | 0 | 0 | 41 |
+| 10 Menu (MN) | 45 | 0 | 0 | 0 | 0 | 0 | 0 | 45 |
+| 11 Stock and purchasing (IN) | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 48 |
+| 12 Staff and payroll (SF) | 35 | 0 | 0 | 0 | 0 | 0 | 0 | 35 |
+| 13 Bookings and guests (BG) | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 48 |
+| 14 Reports and setup (RA) | 47 | 0 | 0 | 0 | 0 | 0 | 0 | 47 |
+| 15 Settings (S) | 46 | 0 | 0 | 0 | 0 | 0 | 0 | 46 |
 | Printer (PR) | 40 | 0 | 0 | 0 | 0 | 0 | 0 | 40 |
 | Till, offline and takeover (TL, OF, XO, AL, TM, CL) | 62 | 0 | 0 | 0 | 0 | 0 | 0 | 62 |
 | Sync and reconciliation (SY) | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 28 |
